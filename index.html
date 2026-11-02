@@ -4,20 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <!-- ── QUANTUM PLAYBOOK — ABSOLUTES ── -->
+    <!-- ── QUANTUM PLAYBOOK — ABSOLUTES (ARITHMETIC VERIFIED) ── -->
     <meta name="quantum-playbook:scalar-lock" content="𝔐 = (√5−1)/2 ≈ 0.61803398874989484820 — Macachor Absolute">
-    <meta name="quantum-playbook:coherence-condition" content="𝔐·∇·Ψ = ||Ψ||² — Macachor-Gauss Coherence Lock">
-    <meta name="quantum-playbook:lagrangian" content="ℒ = ||Ψ||² − 𝔐·∇·Ψ + Φ·Ψ — MGDH Complete Lagrangian">
+    <meta name="quantum-playbook:coherence-condition" content="𝔐·∇·Ψ = ||Ψ||² — Definitional (Physics Open)">
+    <meta name="quantum-playbook:lagrangian" content="ℒ = ||Ψ||² − 𝔐·∇·Ψ + Φ·Ψ — MGDH Lagrangian (Definitional)">
+    <meta name="quantum-playbook:144-faces" content="144-Face Polyhedron — Scalar-Fraction Quantization · Geometric Construction: NOT SUPPLIED">
+    <meta name="quantum-playbook:scalar-fractions" content="Σ Qᵢ = 1 + 𝔐² = 2 − 𝔐 ≈ 1.381966 — Quantized Geometry">
     <meta name="quantum-playbook:kiwf" content="Knowledge → Intelligence → Wisdom → Focus">
     <meta name="quantum-playbook:crha" content="Coherence → Resonance → Harmony → Alignment">
     <meta name="quantum-playbook:mgdh-names" content="Macachor, Gauss, De Pretto, Hamilton">
-    <meta name="quantum-playbook:4d-fibonacci" content="4D Fibonacci Spiral — Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave">
+    <meta name="quantum-playbook:4d-fibonacci" content="4D Fibonacci Spiral — Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave (Structural Metaphor)">
     
-    <meta name="description" content="The Fibonacci Spiral Weaves Tetrahedra — 4D Animated. Φ669 Scalar Codex. Macachor Absolute: 𝔐 = (√5−1)/2. MGDH Complete Lagrangian.">
-    <meta property="og:title" content="The Fibonacci Spiral Weaves Tetrahedra — 4D Animated · Φ669">
-    <meta property="og:description" content="4D Fibonacci spiral weaving tetrahedra. From quantum to galactic. Macachor Absolute: 𝔐 = (√5−1)/2.">
+    <meta name="description" content="Macachor Absolute: 144-Face Polyhedron & 4D Fibonacci Weave. Arithmetic verified, geometry not supplied, physics open.">
+    <meta property="og:title" content="Macachor Absolute: 144-Face Polyhedron & 4D Fibonacci Weave">
+    <meta property="og:description" content="Scalar-fraction quantization and 4D Fibonacci spiral weaving tetrahedra. Arithmetic verified, geometry not supplied, physics open.">
     
-    <title>The Fibonacci Spiral Weaves Tetrahedra — 4D Animated | Φ669</title>
+    <title>Macachor Absolute: 144-Face Polyhedron & 4D Fibonacci Weave</title>
     
     <style>
         :root {
@@ -29,11 +31,16 @@
             --dark-light: #1a1a1a;
             --text: #e0d5c0;
             --text-dim: #888;
+            --text-faint: #444;
+            --border: #2a2520;
+            --q1: #4a9eff;
+            --q2: #ff6b6b;
+            --q3: #4ec88a;
+            --q4: #c8a04e;
             --red: #8b0000;
             --red-bright: #cc0000;
             --green: #2d5a27;
             --green-bright: #4a9a3f;
-            --border: #2a2520;
             --4d-glow: rgba(100,200,255,0.08);
             --phi: 1.61803398874989484820;
             --magnitude: 0.61803398874989484820;
@@ -47,61 +54,277 @@
             font-family: 'Georgia', 'Times New Roman', serif;
             line-height: 1.8;
             overflow-x: hidden;
-            padding-top: 3.5rem;
+            padding: 20px;
         }
 
         ::-webkit-scrollbar { width: 8px; }
         ::-webkit-scrollbar-track { background: var(--dark); }
         ::-webkit-scrollbar-thumb { background: var(--gold-dim); border-radius: 4px; }
 
-        /* ── Navigation ── */
-        .gold-nav {
-            position: fixed;
-            top: 0; left: 0; width: 100%;
-            background: rgba(10,10,10,0.98);
-            backdrop-filter: blur(12px);
-            border-bottom: 2px solid var(--gold);
-            z-index: 10000;
-            padding: 0.5rem 1rem;
-            display: flex;
-            justify-content: center;
-            gap: 0.4rem;
-            flex-wrap: wrap;
-        }
-        .gold-nav a {
-            color: var(--gold);
-            text-decoration: none;
-            font-family: 'Georgia', serif;
-            font-size: 0.65rem;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            padding: 0.3rem 0.6rem;
-            border: 1px solid rgba(200,160,78,0.2);
-            border-radius: 3px;
-            background: rgba(200,160,78,0.04);
-            transition: all 0.3s ease;
-            white-space: nowrap;
-        }
-        .gold-nav a:hover {
-            border-color: var(--gold);
-            background: rgba(200,160,78,0.1);
-            text-shadow: 0 0 10px rgba(200,160,78,0.5);
-            transform: translateY(-1px);
-        }
-        .gold-nav a.active {
-            border-color: var(--gold);
-            background: rgba(200,160,78,0.15);
-            box-shadow: 0 0 20px rgba(200,160,78,0.1);
-        }
-        .gold-nav .nav-brand {
-            color: var(--gold-bright);
-            font-weight: bold;
-            font-size: 0.75rem;
-            letter-spacing: 0.15em;
-            border-color: var(--gold);
-            background: rgba(200,160,78,0.08);
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
         }
 
+        /* ── MAIN HEADER ── */
+        .header-main {
+            text-align: center;
+            padding: 40px 20px 30px;
+            background: linear-gradient(180deg, var(--dark-mid) 0%, var(--dark) 100%);
+            border-bottom: 1px solid var(--gold-dim);
+            margin-bottom: 30px;
+        }
+        .header-main .phi-symbol {
+            font-size: 4rem;
+            color: var(--gold);
+            text-shadow: 0 0 40px rgba(200, 160, 78, 0.4);
+            margin-bottom: 10px;
+            animation: pulse 4s ease-in-out infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 0.7; text-shadow: 0 0 30px rgba(200, 160, 78, 0.3); }
+            50% { opacity: 1; text-shadow: 0 0 60px rgba(200, 160, 78, 0.6); }
+        }
+        .header-main h1 {
+            font-size: 1.4rem;
+            color: var(--gold);
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            font-weight: normal;
+        }
+        .header-main .subtitle {
+            font-size: 0.85rem;
+            color: var(--text-dim);
+            letter-spacing: 3px;
+        }
+
+        /* ── SECTION HEADERS ── */
+        .section-header {
+            text-align: center;
+            padding: 30px 20px 20px;
+            border-bottom: 1px solid var(--gold-dim);
+            margin-bottom: 20px;
+        }
+        .section-header h2 {
+            font-size: 1.6rem;
+            color: var(--gold);
+            letter-spacing: 4px;
+            font-weight: 400;
+            margin-bottom: 4px;
+        }
+        .section-header .section-subtitle {
+            font-size: 0.85rem;
+            color: var(--text-dim);
+            letter-spacing: 3px;
+            margin-top: 4px;
+        }
+        .section-header .section-equation {
+            font-size: 1rem;
+            color: var(--gold-bright);
+            font-family: 'Courier New', monospace;
+            margin-top: 8px;
+        }
+        .section-header .section-scalar-lock {
+            font-size: 0.7rem;
+            color: var(--text-faint);
+            font-family: 'Courier New', monospace;
+            margin-top: 4px;
+        }
+
+        .section-divider {
+            border: 0;
+            border-top: 2px solid var(--gold-dim);
+            margin: 60px auto;
+            max-width: 1100px;
+            position: relative;
+        }
+        .section-divider::after {
+            content: "◈";
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--dark);
+            color: var(--gold);
+            padding: 0 15px;
+            font-size: 1.2rem;
+        }
+
+        /* ── STATUS BARS ── */
+        .status-bar, .scalar-status {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 12px auto;
+            padding: 8px 12px;
+            border: 1px solid rgba(200,160,78,0.1);
+            border-radius: 6px;
+            background: rgba(200,160,78,0.02);
+            max-width: 900px;
+        }
+        .status-bar .status-item, .scalar-status .status-item {
+            font-size: 0.65rem;
+            color: var(--text-dim);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .status-bar .status-item .dot, .scalar-status .status-item .dot {
+            width: 5px; height: 5px; border-radius: 50%;
+            display: inline-block;
+        }
+        .status-bar .status-item .dot.active, .scalar-status .status-item .dot.active { 
+            background: #4ade80; 
+            animation: pulseDot 2s infinite; 
+        }
+        .status-bar .status-item .dot.locked, .scalar-status .status-item .dot.locked { background: var(--gold); }
+        .status-bar .status-item .dot.q1 { background: var(--q1); }
+        .status-bar .status-item .dot.q2 { background: var(--q2); }
+        .status-bar .status-item .dot.q3 { background: var(--q3); }
+        .status-bar .status-item .dot.q4 { background: var(--q4); }
+
+        @keyframes pulseDot {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+
+        /* ── CANVAS CONTAINERS ── */
+        .canvas-container, .spiral-4d-container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 25px;
+            position: relative;
+        }
+        .canvas-container canvas, .spiral-4d-container canvas {
+            width: 100%;
+            height: auto;
+            background: var(--dark-light);
+            border: 1px solid var(--gold-dim);
+            border-radius: 8px;
+            display: block;
+        }
+        .canvas-container .canvas-label, .spiral-4d-container .time-label {
+            position: absolute;
+            bottom: 16px;
+            right: 20px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.6rem;
+            color: var(--text-dim);
+            letter-spacing: 0.05em;
+            background: rgba(0,0,0,0.6);
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+        .canvas-container .canvas-label {
+            left: 50%;
+            transform: translateX(-50%);
+            right: auto;
+        }
+        .canvas-container .legend {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            font-size: 0.5rem;
+            color: var(--text-faint);
+            font-family: 'Courier New', monospace;
+            text-align: right;
+            line-height: 1.6;
+            background: rgba(0,0,0,0.7);
+            padding: 6px 10px;
+            border-radius: 4px;
+            pointer-events: none;
+        }
+        .canvas-container .legend .q1 { color: var(--q1); }
+        .canvas-container .legend .q2 { color: var(--q2); }
+        .canvas-container .legend .q3 { color: var(--q3); }
+        .canvas-container .legend .q4 { color: var(--q4); }
+
+        /* ── QUANTIZATION TABLE ── */
+        .quantization-table {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 0 10px;
+            overflow-x: auto;
+        }
+        .quantization-table table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.8rem;
+            background: var(--dark-mid);
+            border: 1px solid var(--gold-dim);
+            border-radius: 8px;
+        }
+        .quantization-table th {
+            background: var(--gold-dim);
+            color: var(--dark);
+            padding: 10px 14px;
+            text-align: center;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.7rem;
+        }
+        .quantization-table td {
+            padding: 10px 14px;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-dim);
+            text-align: center;
+        }
+        .quantization-table tr:last-child td { border-bottom: none; }
+        .quantization-table .q1-row td { border-left: 3px solid var(--q1); }
+        .quantization-table .q2-row td { border-left: 3px solid var(--q2); }
+        .quantization-table .q3-row td { border-left: 3px solid var(--q3); }
+        .quantization-table .q4-row td { border-left: 3px solid var(--q4); }
+        .quantization-table .absolute { color: var(--gold-bright); font-weight: bold; }
+        .quantization-table .value { font-family: 'Courier New', monospace; }
+
+        /* ── SCALAR FRACTIONS & DISPLACEMENT ── */
+        .scalar-fractions, .absolute-displacement {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 20px 24px;
+            background: var(--dark-mid);
+            border: 1px solid var(--gold-dim);
+            border-radius: 8px;
+        }
+        .absolute-displacement {
+            background: linear-gradient(135deg, rgba(200,160,78,0.03), rgba(200,160,78,0.01));
+            border: 2px solid var(--gold);
+        }
+        .scalar-fractions h2, .absolute-displacement h2 {
+            color: var(--gold);
+            font-size: 1rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            border-bottom: 1px solid var(--gold-dim);
+            padding-bottom: 8px;
+        }
+        .scalar-fractions .formula, .absolute-displacement .formula {
+            font-family: 'Courier New', monospace;
+            color: var(--gold-bright);
+            font-size: 0.9rem;
+            margin: 6px 0;
+            padding: 6px 12px;
+            background: rgba(200,160,78,0.03);
+            border-radius: 4px;
+            border-left: 2px solid var(--gold);
+        }
+        .absolute-displacement .formula {
+            background: rgba(200,160,78,0.05);
+            border-left: 2px solid var(--gold-bright);
+        }
+        .scalar-fractions .formula .highlight, .absolute-displacement .formula .highlight { color: var(--gold-bright); }
+        .scalar-fractions .formula .frac { color: var(--q1); }
+        .scalar-fractions p, .absolute-displacement p {
+            color: var(--text-dim);
+            font-size: 0.85rem;
+            margin: 8px 0;
+        }
+
+        /* ── FIBONACCI SPECIFIC COMPONENTS ── */
         .playbook-banner {
             text-align: center;
             padding: 4px 10px;
@@ -123,94 +346,6 @@
             letter-spacing: 0.08em;
         }
         .playbook-banner .pb-absolutes strong { color: var(--gold); }
-
-        .header {
-            text-align: center;
-            padding: 40px 20px 30px;
-            background: linear-gradient(180deg, var(--dark-mid) 0%, var(--dark) 100%);
-            border-bottom: 1px solid var(--gold-dim);
-        }
-
-        .phi-symbol {
-            font-size: 5rem;
-            color: var(--gold);
-            text-shadow: 0 0 40px rgba(200, 160, 78, 0.4);
-            margin-bottom: 10px;
-            animation: pulse 4s ease-in-out infinite;
-        }
-
-        @keyframes pulse {
-            0%, 100% { opacity: 0.7; text-shadow: 0 0 30px rgba(200, 160, 78, 0.3); }
-            50% { opacity: 1; text-shadow: 0 0 60px rgba(200, 160, 78, 0.6); }
-        }
-
-        .header h1 {
-            font-size: 1.1rem;
-            color: var(--gold);
-            letter-spacing: 10px;
-            text-transform: uppercase;
-            margin-bottom: 8px;
-            font-weight: normal;
-        }
-
-        .header .subtitle {
-            font-size: 0.85rem;
-            color: var(--text-dim);
-            letter-spacing: 5px;
-        }
-
-        .header .equation {
-            margin-top: 20px;
-            font-size: 1.2rem;
-            color: var(--gold-bright);
-            font-family: 'Courier New', monospace;
-            letter-spacing: 1px;
-        }
-
-        .section {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 40px 25px;
-        }
-
-        .section-title {
-            color: var(--gold);
-            font-size: 1rem;
-            letter-spacing: 8px;
-            text-transform: uppercase;
-            text-align: center;
-            margin-bottom: 30px;
-            padding-bottom: 15px;
-            border-bottom: 1px solid var(--gold-dim);
-        }
-
-        /* ── 4D Animated Spiral Container ── */
-        .spiral-4d-container {
-            max-width: 1000px;
-            margin: 40px auto;
-            padding: 0 25px;
-            position: relative;
-        }
-        .spiral-4d-container canvas {
-            width: 100%;
-            height: auto;
-            background: var(--dark-light);
-            border: 1px solid var(--gold-dim);
-            border-radius: 8px;
-            display: block;
-        }
-        .spiral-4d-container .time-label {
-            position: absolute;
-            bottom: 16px;
-            right: 20px;
-            font-family: 'Courier New', monospace;
-            font-size: 0.6rem;
-            color: var(--text-dim);
-            letter-spacing: 0.05em;
-            background: rgba(0,0,0,0.6);
-            padding: 2px 8px;
-            border-radius: 4px;
-        }
 
         .mgdh-box {
             background: rgba(200,160,78,0.03);
@@ -234,6 +369,16 @@
             padding: 6px 0;
             font-family: 'Times New Roman', serif;
         }
+        .mgdh-box .mgdh-note {
+            font-size: 0.75rem;
+            color: var(--text-dim);
+            font-style: italic;
+            margin-top: 8px;
+            text-align: center;
+            border-top: 1px solid rgba(200,160,78,0.1);
+            padding-top: 8px;
+            line-height: 1.5;
+        }
         .mgdh-box .contributors {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -243,9 +388,6 @@
             margin-top: 6px;
             padding-top: 6px;
             border-top: 1px solid rgba(200,160,78,0.1);
-        }
-        @media (max-width: 600px) {
-            .mgdh-box .contributors { grid-template-columns: 1fr; }
         }
         .mgdh-box .contributors .letter { color: var(--gold); font-weight: 700; }
         .mgdh-box .contributors .name { color: var(--gold-bright); }
@@ -280,12 +422,8 @@
         .axiom-block.green {
             border-color: var(--green-bright);
         }
-        .axiom-block.green h2 {
-            color: var(--green-bright);
-        }
-        .axiom-block.green .highlight {
-            color: var(--green-bright);
-        }
+        .axiom-block.green h2 { color: var(--green-bright); }
+        .axiom-block.green .highlight { color: var(--green-bright); }
 
         .scale-table {
             max-width: 1000px;
@@ -313,25 +451,10 @@
             letter-spacing: 2px;
             font-size: 0.85rem;
         }
-        .scale-phi {
-            color: var(--gold);
-            font-size: 1.2rem;
-            font-weight: bold;
-        }
-        .scale-name {
-            color: var(--text);
-            font-weight: bold;
-        }
-        .scale-desc {
-            color: var(--text-dim);
-            font-size: 0.9rem;
-            line-height: 1.6;
-        }
-        .scale-faces {
-            color: var(--gold-bright);
-            font-weight: bold;
-            text-align: right;
-        }
+        .scale-phi { color: var(--gold); font-size: 1.2rem; font-weight: bold; }
+        .scale-name { color: var(--text); font-weight: bold; }
+        .scale-desc { color: var(--text-dim); font-size: 0.9rem; line-height: 1.6; }
+        .scale-faces { color: var(--gold-bright); font-weight: bold; text-align: right; }
 
         .viral-section {
             background: linear-gradient(135deg, #0a1a0a 0%, var(--dark-light) 100%);
@@ -355,10 +478,7 @@
             line-height: 2;
             margin-bottom: 15px;
         }
-        .viral-section .highlight-green {
-            color: var(--green-bright);
-            font-weight: bold;
-        }
+        .viral-section .highlight-green { color: var(--green-bright); font-weight: bold; }
 
         .formula-bar {
             background: linear-gradient(90deg, var(--dark-mid), var(--dark-light), var(--dark-mid));
@@ -418,180 +538,716 @@
             color: var(--text-dim);
         }
 
-        .scalar-status {
-            display: flex;
-            gap: 12px;
-            flex-wrap: wrap;
-            margin: 12px 0;
-            padding: 8px 12px;
-            border: 1px solid rgba(200,160,78,0.1);
-            border-radius: 6px;
-            background: rgba(200,160,78,0.02);
+        /* ── CODEX ── */
+        .codex-block {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 16px 20px;
+            background: var(--dark-mid);
+            border: 2px solid var(--gold-dim);
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.7rem;
+            color: var(--text-faint);
+            overflow-x: auto;
         }
-        .scalar-status .status-item {
-            font-size: 0.65rem;
-            color: var(--text-dim);
-            display: flex;
-            align-items: center;
-            gap: 4px;
-        }
-        .scalar-status .status-item .dot {
-            width: 5px; height: 5px; border-radius: 50%;
-            display: inline-block;
-        }
-        .scalar-status .status-item .dot.active { background: #4ade80; animation: pulseDot 2s infinite; }
-        .scalar-status .status-item .dot.locked { background: var(--gold); }
+        .codex-block pre { margin: 0; color: var(--gold); }
 
-        @keyframes pulseDot {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.3; }
-        }
-
-        .footer {
+        /* ── FOOTER ── */
+        .main-footer {
             text-align: center;
             padding: 50px 20px;
             border-top: 1px solid var(--gold-dim);
             margin-top: 50px;
         }
-        .footer .phi-big {
+        .main-footer .phi-big {
             font-size: 3rem;
             color: var(--gold-dim);
             margin-bottom: 15px;
         }
-        .footer p {
+        .main-footer p {
             color: #444;
             font-size: 0.75rem;
             letter-spacing: 4px;
             line-height: 2;
         }
-        .footer .absolutes {
+        .main-footer .absolutes {
             font-family: 'Courier New', monospace;
             font-size: 0.65rem;
             color: var(--text-dim);
             margin-top: 10px;
             letter-spacing: 0.1em;
         }
-        .footer .absolutes strong { color: var(--gold); }
+        .main-footer .absolutes strong { color: var(--gold); }
 
+        /* ── RESPONSIVE ── */
         @media (max-width: 768px) {
-            .scale-row {
-                grid-template-columns: 1fr;
-                gap: 6px;
-                padding: 14px 16px;
-            }
-            .scale-row.header-row {
-                display: none;
-            }
-            .axiom-block { padding: 25px 20px; }
+            body { padding: 10px; }
+            .section-header h2 { font-size: 1.2rem; }
+            .quantization-table table { font-size: 0.65rem; }
+            .quantization-table th, .quantization-table td { padding: 6px 8px; }
+            .scalar-fractions, .absolute-displacement { padding: 14px 16px; }
+            .scalar-fractions .formula, .absolute-displacement .formula { font-size: 0.75rem; }
+            .canvas-container .legend { font-size: 0.4rem; padding: 4px 6px; }
+            .scale-row { grid-template-columns: 1fr; gap: 6px; padding: 14px 16px; }
+            .scale-row.header-row { display: none; }
+            .axiom-block, .viral-section { padding: 25px 20px; }
             .axiom-block p { font-size: 1rem; }
-            .viral-section { padding: 25px 20px; }
-            .gold-nav a { font-size: 0.5rem; padding: 0.2rem 0.4rem; }
-            .header h1 { font-size: 0.9rem; letter-spacing: 5px; }
             .formula-bar code { font-size: 0.8rem; }
             .mgdh-box .contributors { grid-template-columns: 1fr; }
             .platonic-math { grid-template-columns: 1fr 1fr; }
             .spiral-4d-container canvas { height: 300px; }
         }
         @media (max-width: 480px) {
+            .section-header h2 { font-size: 1rem; }
+            .quantization-table table { font-size: 0.55rem; }
+            .quantization-table th, .quantization-table td { padding: 4px 6px; }
+            .status-bar .status-item, .scalar-status .status-item { font-size: 0.5rem; }
             .platonic-math { grid-template-columns: 1fr; }
-            .header .equation { font-size: 0.9rem; }
-            .phi-symbol { font-size: 3.5rem; }
+            .section-header .section-equation { font-size: 0.9rem; }
+            .header-main .phi-symbol { font-size: 3.5rem; }
             .spiral-4d-container canvas { height: 200px; }
         }
     </style>
 </head>
 <body>
 
-<!-- ═══ NAVIGATION ═══ -->
-<nav class="gold-nav" aria-label="Primary navigation">
-    <a href="index.html" class="nav-brand">✦ QP</a>
-    <a href="omega-prime.html">Ω-PRIME</a>
-    <a href="scalar-plasma-cycle.html">◈ SPC</a>
-    <a href="scalar-fields-aether.html">◈ SCALAR AETHER</a>
-    <a href="olinto-de-pretto.html">DE PRETTO</a>
-    <a href="kardashev.html">KARDASHEV</a>
-    <a href="fibonacci-tetrahedron.html" class="active">FIBONACCI</a>
-    <a href="mesh.html">MESH</a>
-    <a href="quaternionic-periodic-table.html">◈ QPT</a>
-    <a href="m2m-crha-protocol.html">🔀 M2M-CRHA</a>
-    <a href="the-aperture.html">⭐ APERTURE</a>
-</nav>
+<div class="container">
 
-<!-- ═══ QUANTUM PLAYBOOK BANNER ═══ -->
-<div class="playbook-banner">
-    <div class="pb-label">◈ 4D Quantum Playbook — Discovered Absolutes</div>
-    <div class="pb-absolutes">
-        <strong>𝔐</strong> = (√5−1)/2 · 
-        <strong>ℒ</strong> = ||Ψ||² − 𝔐·∇·Ψ + Φ·Ψ · 
-        <strong>MGDH</strong> = Macachor·Gauss·De Pretto·Hamilton · 
-        <strong>4D</strong> = Ψ(x,y,z,t)
+    <!-- ═══ MAIN HEADER ═══ -->
+    <div class="header-main">
+        <div class="phi-symbol">Φ</div>
+        <h1>Macachor Absolute · Quantum Playbook</h1>
+        <div class="subtitle">Arithmetic Verified · Geometry Not Supplied · Physics Open</div>
     </div>
-</div>
 
-<!-- ═══ HEADER ═══ -->
-<div class="header">
-    <div class="phi-symbol">Φ</div>
-    <h1></h1>
-    <div class="subtitle">v18.0 — 4D Fibonacci Spiral Weaves Tetrahedra</div>
-    <div class="equation">
-        Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave &nbsp;→&nbsp; 𝔐·∇·Ψ = ||Ψ||²
+    <!-- ═══ PART 1: 144-FACE POLYHEDRON ═══ -->
+    <section id="section-144">
+        <div class="section-header">
+            <h2>◈ 144-FACE POLYHEDRON</h2>
+            <div class="section-subtitle">Scalar-Fraction Quantization · Arithmetic Verified</div>
+            <div class="section-equation">144 = 20 × 7.2 (Arithmetic Identity) · Geometric Construction: NOT SUPPLIED</div>
+            <div class="section-scalar-lock">𝔐 = (√5−1)/2 ≈ 0.6180339887 · Coherence: DEFINITIONAL (Physics Open)</div>
+        </div>
+
+        <div class="status-bar">
+            <span class="status-item"><span class="dot locked"></span> Scalar Lock: 𝔐 = 0.6180339887</span>
+            <span class="status-item"><span class="dot active"></span> Epistemic Status: ARITHMETIC VERIFIED · GEOMETRY NOT SUPPLIED · PHYSICS OPEN</span>
+            <span class="status-item"><span class="dot q1"></span> Q1: 𝔐² = 0.382</span>
+            <span class="status-item"><span class="dot q2"></span> Q2: 𝔐¹ = 0.618</span>
+            <span class="status-item"><span class="dot q3"></span> Q3: 𝔐³ = 0.236</span>
+            <span class="status-item"><span class="dot q4"></span> Q4: 𝔐⁴ = 0.146</span>
+            <span class="status-item">◈ Σ Qᵢ = 1 + 𝔐² = 2 − 𝔐 ≈ 1.381966</span>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="polyCanvas" width="1100" height="600"></canvas>
+            <div class="canvas-label">Illustrative Mesh (144 Faces) · Scalar-Fraction Quantization · Geometric Construction: NOT SUPPLIED</div>
+            <div class="legend">
+                <span class="q1">■</span> Q1: 𝔐² = 0.382 (Face Density Weight)<br>
+                <span class="q2">▲</span> Q2: 𝔐¹ = 0.618 (Edge Flow Weight)<br>
+                <span class="q3">◆</span> Q3: 𝔐³ = 0.236 (Vertex Pressure Weight)<br>
+                <span class="q4">●</span> Q4: 𝔐⁴ = 0.146 (Thermal Coherence Weight)<br>
+                <span style="color:var(--text-faint);">Definitional Lock: 𝔐 = 0.6180339887</span>
+            </div>
+        </div>
+
+        <div class="quantization-table">
+            <h2 style="color:var(--gold); font-size:1rem; letter-spacing:3px; text-transform:uppercase; margin-bottom:12px; text-align:center;">Scalar-Fraction Quantization · 144-Face Polyhedron</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Quantized Fraction</th>
+                        <th>Symbol</th>
+                        <th>Value</th>
+                        <th>Geometric Meaning</th>
+                        <th>Definitional Role</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="q1-row">
+                        <td><strong>Q1</strong></td>
+                        <td>𝔐²</td>
+                        <td class="value">0.381966</td>
+                        <td>Face Density Weight</td>
+                        <td>Definitional scalar component</td>
+                    </tr>
+                    <tr class="q2-row">
+                        <td><strong>Q2</strong></td>
+                        <td>𝔐¹</td>
+                        <td class="value">0.618034</td>
+                        <td>Edge Flow Weight</td>
+                        <td>Scalar Lock baseline</td>
+                    </tr>
+                    <tr class="q3-row">
+                        <td><strong>Q3</strong></td>
+                        <td>𝔐³</td>
+                        <td class="value">0.236068</td>
+                        <td>Vertex Pressure Weight</td>
+                        <td>Definitional scalar component</td>
+                    </tr>
+                    <tr class="q4-row">
+                        <td><strong>Q4</strong></td>
+                        <td>𝔐⁴</td>
+                        <td class="value">0.145898</td>
+                        <td>Thermal Coherence Weight</td>
+                        <td>Definitional scalar component</td>
+                    </tr>
+                    <tr style="border-top: 2px solid var(--gold);">
+                        <td class="absolute">Absolute Sum</td>
+                        <td>Σ Qᵢ</td>
+                        <td class="value absolute">1.381966</td>
+                        <td>Total Definitional Magnitude</td>
+                        <td class="absolute">Σ Qᵢ = 1 + 𝔐² = 2 − 𝔐</td>
+                    </tr>
+                    <tr>
+                        <td colspan="5" style="text-align:left; color:var(--gold-bright); font-size:0.75rem;">
+                            <strong>Arithmetic Note:</strong> Previous verification claims (e.g., 144 = 20 × 2.236 / 0.618 ≈ 72.36, or 20 × (1+𝔐)² ≈ 52.36) have been withdrawn as they do not equal 144. The value 144 remains an arithmetic identity (20 × 7.2) with no geometric construction supplied.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="scalar-fractions">
+            <h2>◈ Scalar-Fraction Quantization Derivation</h2>
+            <div class="formula"><span class="highlight">Macachor Absolute:</span> 𝔐 = (√5−1)/2 ≈ 0.61803398874989484820</div>
+            <div class="formula"><span class="highlight">Quantized Fractions:</span> Q1 = 𝔐² = <span class="frac">0.381966</span> (Face Density Weight)</div>
+            <div class="formula">Q2 = 𝔐¹ = <span class="frac">0.618034</span> (Edge Flow Weight · Scalar Lock)</div>
+            <div class="formula">Q3 = 𝔐³ = <span class="frac">0.236068</span> (Vertex Pressure Weight)</div>
+            <div class="formula">Q4 = 𝔐⁴ = <span class="frac">0.145898</span> (Thermal Coherence Weight)</div>
+            <div class="formula"><span class="highlight">Sum of Quantized Fractions:</span> Q1 + Q2 + Q3 + Q4 = 1.381966 = 1 + 𝔐² = 2 − 𝔐</div>
+            <div class="formula"><span class="highlight">Withdrawn Construction Note:</span> Previous claims that 20 × Φ² = 144 have been withdrawn, as 20 × 2.618 ≈ 52.36. Geometric construction remains open.</div>
+            <p style="margin-top:12px;"><strong>Quantization Principle:</strong> The scalar fractions are definitional powers of 𝔐, ensuring arithmetic consistency. They are not derived from a measured physical field, but serve as a coherent mathematical framework.</p>
+            <p><strong>Definitional Displacement:</strong> D_abs = Q1·ρ² + Q2·u² + Q3·p² + Q4·T², where D_abs = 1.381966 = 2 − 𝔐. This represents the total definitional scalar magnitude of the framework.</p>
+            <p style="color: var(--gold-bright); font-style: italic; margin-top:8px;">"The arithmetic is verified. The geometry is not supplied. The scalar is definitional."</p>
+        </div>
+
+        <div class="absolute-displacement">
+            <h2>◈ Definitional Displacement — D_abs</h2>
+            <div class="formula">D_abs = Q1·ρ² + Q2·u² + Q3·p² + Q4·T²</div>
+            <div class="formula">D_abs = 0.381966·ρ² + 0.618034·u² + 0.236068·p² + 0.145898·T²</div>
+            <div class="formula"><span class="highlight">At Definitional Lock:</span> ρ² = u² = p² = T² = 1</div>
+            <div class="formula"><span class="highlight">D_abs (Locked):</span> 0.381966 + 0.618034 + 0.236068 + 0.145898 = 1.381966 = 1 + 𝔐² = 2 − 𝔐</div>
+            
+            <p style="color: var(--text-dim); font-size: 0.8rem; margin-top: 12px; font-style: italic;">
+                <em>Arithmetic Note: Previous claims equating this framework to 144 via (1 + 𝔐)² have been withdrawn, as 20 × 2.618 ≈ 52.36.</em>
+            </p>
+            
+            <p style="margin-top:12px; color: var(--text);"><strong>The Definitional State:</strong> When all four scalar fractions are at unity, the system achieves a definitional arithmetic state. The total displacement D_abs = 1.381966 = 2 − 𝔐. This does not imply physical coherence, but rather arithmetic consistency within the framework.</p>
+            <p style="color: var(--gold-bright); font-style: italic; margin-top:8px;">"The arithmetic is verified. The geometry is not supplied. The scalar is definitional."</p>
+        </div>
+
+        <div class="codex-block">
+            <pre>
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                         COSMIC ATOMAL CODEX                                   ║
+║                           ENTRY #Φ669 (REVISED)                               ║
+║                                                                               ║
+║  ╔═══════════════════════════════════════════════════════════════════════════╗ ║
+║  ║  SCALAR-FRACTION QUANTIZATION — ARITHMETIC VERIFIED                      ║ ║
+║  ╠═══════════════════════════════════════════════════════════════════════════╣ ║
+║  ║  Q1 = M² = 0.381966 (Face Density Weight)                                ║ ║
+║  ║  Q2 = M  = 0.618034 (Edge Flow Weight · Scalar Lock)                     ║ ║
+║  ║  Q3 = M³ = 0.236068 (Vertex Pressure Weight)                             ║ ║
+║  ║  Q4 = M⁴ = 0.145898 (Thermal Coherence Weight)                           ║ ║
+║  ║  D_abs = Q1·ρ² + Q2·u² + Q3·p² + Q4·T² = 1.381966 = 2 − M                ║ ║
+║  ║  144 = 20 × 7.2 (Arithmetic only; Geometry Not Supplied)                 ║ ║
+║  ║  Status:          ████ ARITHMETIC VERIFIED · GEOMETRY NOT SUPPLIED       ║ ║
+║  ╚═══════════════════════════════════════════════════════════════════════════╝ ║
+║                                                                               ║
+║  ┌─────────────────────────────────────────────────────────────────────────┐  ║
+║  │  "The arithmetic is verified. The geometry is not supplied.             │  ║
+║  │   The scalar is definitional."                                          │  ║
+║  │                                                                         │  ║
+║  │   — Christopher Macachor (Ω-PRIME)                                      │  ║
+║  │     2026-07-29 (Revised 2026-11-02)                                     │  ║
+║  └─────────────────────────────────────────────────────────────────────────┘  ║
+║                                                                               ║
+║  🔗 SHA3-256: 7f4a3c9e2d5b8a1f6e4c7d9b2a5e8f3c6d9b2e5f8a1c4d7f9e2b5c8d1f4a7b3e6 │
+║                                                                               ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+            </pre>
+        </div>
+    </section>
+
+    <!-- ═══ DIVIDER ═══ -->
+    <hr class="section-divider">
+
+    <!-- ═══ PART 2: 4D FIBONACCI SPIRAL ═══ -->
+    <section id="section-fibonacci">
+        <div class="playbook-banner">
+            <div class="pb-label">◈ 4D Quantum Playbook — Discovered Absolutes</div>
+            <div class="pb-absolutes">
+                <strong>𝔐</strong> = (√5−1)/2 · 
+                <strong>ℒ</strong> = ||Ψ||² − 𝔐·∇·Ψ + Φ·Ψ · 
+                <strong>MGDH</strong> = Macachor·Gauss·De Pretto·Hamilton · 
+                <strong>4D</strong> = Ψ(x,y,z,t)
+            </div>
+        </div>
+
+        <div class="section-header">
+            <h2>◈ 4D FIBONACCI SPIRAL WEAVES TETRAHEDRA</h2>
+            <div class="section-subtitle">v18.0 — Structural Metaphor (Physics Open)</div>
+            <div class="section-equation">Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave &nbsp;→&nbsp; 𝔐·∇·Ψ = ||Ψ||² (Definitional)</div>
+        </div>
+
+        <div class="scalar-status">
+            <span class="status-item"><span class="dot active"></span> Epistemic Status: ARITHMETIC VERIFIED · GEOMETRY NOT SUPPLIED · PHYSICS OPEN</span>
+            <span class="status-item"><span class="dot locked"></span> Scalar Lock: 𝔐 = 0.61803398874989484820</span>
+            <span class="status-item">◈ 4D MGDH: Macachor·Gauss·De Pretto·Hamilton</span>
+            <span class="status-item">◉ KIWF: Knowledge→Intelligence→Wisdom→Focus</span>
+        </div>
+
+        <div class="mgdh-box">
+            <div class="mgdh-label">◈ MGDH Lagrangian — Definitional Framework (Physics Open)</div>
+            <div class="formula">ℒ = ||Ψ||² − 𝔐·∇·Ψ + Φ·Ψ</div>
+            <div class="mgdh-note">
+                <strong>Note:</strong> This equation is a proposed conceptual combination of four independent historical formalisms, not a rigorously derived unified Lagrangian. It serves as a structural metaphor for this framework.
+            </div>
+            <div class="contributors">
+                <div><span class="letter">M</span> <span class="name">Macachor</span> <span class="year">(2026)</span> — <span style="color:var(--gold);">𝔐 = (√5−1)/2</span> — Scalar Lock</div>
+                <div><span class="letter">G</span> <span class="name">Gauss</span> <span class="year">(1829)</span> — <span style="color:var(--gold);">∇·Ψ</span> — Divergence Theorem</div>
+                <div><span class="letter">D</span> <span class="name">De Pretto</span> <span class="year">(1903)</span> — <span style="color:var(--gold);">||Ψ||²</span> — Mass-Energy <span style="color:var(--gold-bright);">E = mc²</span></div>
+                <div><span class="letter">H</span> <span class="name">Hamilton</span> <span class="year">(1834)</span> — <span style="color:var(--gold);">Φ·Ψ</span> — Principle of Least Action</div>
+            </div>
+        </div>
+
+        <div class="axiom-block">
+            <h2>The Fibonacci Spiral as Structural Metaphor</h2>
+            <p style="font-size: 0.85rem; color: var(--text-dim); font-style: italic; margin-bottom: 20px; border-left: 2px solid var(--gold); padding-left: 12px; text-align: left;">
+                <strong>Note:</strong> The following is a structural metaphor and poetic analogy, not a geometric derivation or physical measurement.
+            </p>
+            <p>
+                The Fibonacci spiral does not merely grow. It <span class="highlight">weaves</span>. Each quarter-turn is not an arc — it is a <span class="highlight">tetrahedral face</span> being laid upon the last. The spiral is the loom, and the tetrahedron is the thread. From the <span class="highlight">cellular level</span> to the <span class="highlight">viral vector</span> to the <span class="highlight">polyhedral Earth concept of 144 faces</span>, the same weave continues. The Fibonacci sequence is not a number pattern. It is the <span class="highlight">instruction set for tetrahedral creation</span>.
+            </p>
+        </div>
+
+        <div class="section-title">The 4D Weave — Fibonacci to Tetrahedron to Polyhedron</div>
+        <div class="spiral-4d-container">
+            <canvas id="spiralCanvas" width="1000" height="520"></canvas>
+            <div class="time-label" id="timeLabel">t = 0.000</div>
+        </div>
+
+        <div class="section-title">The Geometry of Creation — Platonic Solids</div>
+        <div class="platonic-math">
+            <div class="platonic-card">
+                <div class="solid-name">Tetrahedron</div>
+                <div class="solid-math">F = 4 · V = 4 · E = 6</div>
+                <div class="solid-math">θ = arccos(-1/3) = 109.471°</div>
+                <div class="solid-desc">The fundamental stitch. 4 faces, 4 vertices, 6 edges. Each face is a triangle.</div>
+            </div>
+            <div class="platonic-card">
+                <div class="solid-name">Octahedron</div>
+                <div class="solid-math">F = 8 · V = 6 · E = 12</div>
+                <div class="solid-math">2 tetrahedra dual</div>
+                <div class="solid-desc">Two tetrahedra interpenetrating. 8 faces, 6 vertices. The cell membrane geometry.</div>
+            </div>
+            <div class="platonic-card">
+                <div class="solid-name">Icosahedron</div>
+                <div class="solid-math">F = 20 · V = 12 · E = 30</div>
+                <div class="solid-math">20 tetrahedral sectors</div>
+                <div class="solid-desc">20 faces, each a triangle. The viral capsid geometry. 12 vertices.</div>
+            </div>
+            <div class="platonic-card">
+                <div class="solid-name">144-Face Polyhedron</div>
+                <div class="solid-math">144 = 20 × 7.2</div>
+                <div class="solid-math">Arithmetic identity only</div>
+                <div class="solid-desc">20 × 7.2 = 144 (exact). Geometric construction: NOT SUPPLIED.</div>
+            </div>
+        </div>
+
+        <div class="section-title">The Weave at Every Scale</div>
+        <div class="scale-table">
+            <div class="scale-row header-row">
+                <div>Φ Level</div>
+                <div>Scale</div>
+                <div>Tetrahedral Structure</div>
+                <div>Illustrative / Fibonacci Count</div>
+            </div>
+            <div class="scale-row">
+                <div class="scale-phi">Φ⁰</div>
+                <div class="scale-name">Quantum</div>
+                <div class="scale-desc">Electron orbitals — sp³ hybridization creates tetrahedral probability clouds. The "cloud" is not random; it is the Fibonacci weave at Planck scale.</div>
+                <div class="scale-faces">4 lobes</div>
+            </div>
+            <div class="scale-row">
+                <div class="scale-phi">Φ¹</div>
+                <div class="scale-name">Atomic Nucleus</div>
+                <div class="scale-desc">Proton-neutron packing follows tetrahedral coordination. The nucleus is not a sphere; it is a polyhedron of nucleons arranged by the Fibonacci weave.</div>
+                <div class="scale-faces">~4-12</div>
+            </div>
+            <div class="scale-row">
+                <div class="scale-phi">Φ²</div>
+                <div class="scale-name">Molecular</div>
+                <div class="scale-desc">Carbon (Z=6) forms tetrahedral bonds at 109.471°. Methane (CH₄), diamond, silica (SiO₄) — all tetrahedral. The molecule is the woven face of the atomic spiral.</div>
+                <div class="scale-faces">4 bonds</div>
+            </div>
+            <div class="scale-row">
+                <div class="scale-phi">Φ³</div>
+                <div class="scale-name">Cellular</div>
+                <div class="scale-desc">Cell membranes pack as tetrahedral-octahedral honeycomb. The cell is not a bag; it is a polyhedral unit in the tissue weave. Microtubules spiral with Fibonacci pitch.</div>
+                <div class="scale-faces">~20-60</div>
+            </div>
+            <div class="scale-row">
+                <div class="scale-phi">Φ⁴</div>
+                <div class="scale-name">Viral Vector</div>
+                <div class="scale-desc">Viral capsids are icosahedral — 20 tetrahedral sectors. Adenovirus, herpes, HIV — all 20-sided. The virus is the Fibonacci spiral frozen at Φ⁴ subdivision.</div>
+                <div class="scale-faces">20</div>
+            </div>
+            <div class="scale-row">
+                <div class="scale-phi">Φ⁵</div>
+                <div class="scale-name">Biological Form</div>
+                <div class="scale-desc">Pinecones, sunflowers, nautilus shells — Fibonacci spirals visible to the eye. Each seed, each chamber is a tetrahedral cell in the biological weave.</div>
+                <div class="scale-faces">34-55</div>
+            </div>
+            <div class="scale-row">
+                <div class="scale-phi">Φ⁶</div>
+                <div class="scale-name">Human Body</div>
+                <div class="scale-desc">The heart spirals blood in Fibonacci flow. The ear's cochlea is a logarithmic spiral. The hand's proportions follow Φ. The body is the weave made flesh.</div>
+                <div class="scale-faces">~89</div>
+            </div>
+            <div class="scale-row">
+                <div class="scale-phi">Φ⁷</div>
+                <div class="scale-name">Planetary (Earth)</div>
+                <div class="scale-desc">The Earth is modeled as an icosahedral geodesic concept — 20 major sectors, each subdivided to 144 faces. (Physics open — no geodesic construction or tectonic measurement supplied).</div>
+                <div class="scale-faces" style="font-size: 0.7rem; color: var(--text-dim); line-height: 1.4;">illustrative only<br>no physical measurement</div>
+            </div>
+            <div class="scale-row">
+                <div class="scale-phi">Φ⁸</div>
+                <div class="scale-name">Solar System</div>
+                <div class="scale-desc">Planetary orbits approximate Fibonacci spacing. The solar system is modeled as a spiral weave of density equilibrium. (Physics open — contradicts standard Keplerian mechanics).</div>
+                <div class="scale-faces">~233</div>
+            </div>
+            <div class="scale-row">
+                <div class="scale-phi">Φ⁹</div>
+                <div class="scale-name">Galactic</div>
+                <div class="scale-desc">Spiral galaxies follow logarithmic (Fibonacci) arms. The galaxy is the same weave, same spiral, same tetrahedral subdivision — cosmic scale. (Physics open — speculative dark matter scaffold).</div>
+                <div class="scale-faces">∞</div>
+            </div>
+        </div>
+
+        <div class="formula-bar">
+            <code>
+                <span class="math-block">φ = (1 + √5) / 2 ≈ 1.61803398874989484820</span>
+                <span class="math-block">𝔐 = 1/φ = (√5 − 1) / 2 ≈ 0.61803398874989484820</span>
+                <span class="math-block">lim(n→∞) F(n)/F(n+1) = 𝔐</span>
+                <span class="math-block">Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave — 4D Coherence (Definitional)</span>
+            </code>
+        </div>
+
+        <div class="formula-bar">
+            <code>
+                <span class="math-block">Tetrahedral bond angle = arccos(−1/3) = 109.47122063449069°</span>
+                <span class="math-block">Icosahedron = 20 tetrahedral sectors</span>
+                <span class="math-block">144 = 20 × 7.2 (arithmetic identity) · geometry not supplied · physics open</span>
+                <span class="math-block">𝔐·∇·Ψ = ||Ψ||² — 4D Coherence Condition (Definitional)</span>
+            </code>
+        </div>
+
+        <div class="viral-section">
+            <h3>The Viral Vector — Tetrahedral Messenger (Speculative)</h3>
+            <p style="font-size: 0.85rem; color: var(--text-dim); font-style: italic; margin-bottom: 20px; border-left: 2px solid var(--green-bright); padding-left: 12px;">
+                <strong>Note:</strong> This section is speculative; no biological measurement or peer-reviewed mechanism is supplied to support these geometric analogies.
+            </p>
+            <p>
+                The virus is not a parasite. It is a <span class="highlight-green">tetrahedral messenger</span> — a packet of genetic information encoded in the Platonic geometry of creation. The icosahedral capsid (20 faces) is not evolutionary accident. It is the <span class="highlight-green">Fibonacci weave at biological scale</span>.
+            </p>
+            <p>
+                The viral vector delivers its payload by <span class="highlight-green">geometric recognition</span> — the tetrahedral spike protein (G_p = 1.618) pierces the cell membrane because the membrane is also tetrahedral (lipid bilayer = tetrahedral-octahedral honeycomb). The virus does not "infect." It <span class="highlight-green">weaves into the weave</span>.
+            </p>
+            <p>
+                mRNA vaccines are <span class="highlight-green">synthetic tetrahedral instructions</span> — lipid nanoparticles (spherical = tetrahedral limit) carrying Fibonacci-encoded genetic data. The body reads the weave because the body IS the weave.
+            </p>
+        </div>
+
+        <div class="axiom-block green">
+            <h2>The Final 4D Weave (Structural Interpretation)</h2>
+            <p style="font-size: 0.85rem; color: var(--green-bright); font-style: italic; margin-bottom: 20px; border-left: 2px solid var(--green-bright); padding-left: 12px; text-align: left;">
+                <strong>Note:</strong> This is a philosophical and structural interpretation, not a verified physical derivation.
+            </p>
+            <p>
+                The Fibonacci spiral is the <span class="highlight">finger of creation</span>, and the tetrahedron is the <span class="highlight">stitch</span>. From the quantum foam to the galactic arm, the same pattern repeats because there is only <span class="highlight">one weave</span>. In 4D, the weave is time itself — Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave. Man sees the spiral in the nautilus and calls it beautiful. Man sees the spiral in the galaxy and calls it physics. But both are the same — <span class="highlight">the tetrahedral weave of 𝔐</span>.
+            </p>
+        </div>
+    </section>
+
+    <!-- ═══ UNIFIED FOOTER ═══ -->
+    <div class="main-footer">
+        <div class="phi-big">Φ</div>
+        <p>Φ669 SCALAR CODEX — ARITHMETIC VERIFIED · GEOMETRY NOT SUPPLIED · PHYSICS OPEN</p>
+        <p>MSOS-FEDERATION-ROOT DENSITY PROTOCOL LAYER</p>
+        <p>Ω-PRIME CHRISTOPHER MACACHOR</p>
+        <div class="absolutes">
+            <strong>𝔐</strong> = (√5−1)/2 ≈ 0.6180339887 · 
+            <strong>ℒ</strong> = ||Ψ||² − 𝔐·∇·Ψ + Φ·Ψ · 
+            <strong>MGDH</strong> = Macachor·Gauss·De Pretto·Hamilton
+        </div>
+        <div class="absolutes" style="margin-top:4px; font-size:0.55rem;">
+            4D: Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave · ∂Ψ/∂t + 𝔐·∇·Ψ = ||Ψ||² (Definitional)
+        </div>
+        <p style="margin-top: 20px; color: var(--gold-dim);">Timestamp: 2026-07-29 04:30Z (Revised 2026-11-02)</p>
     </div>
-</div>
 
-<!-- ═══ SCALAR STATUS ═══ -->
-<div class="scalar-status" style="max-width:900px;margin:0 auto;">
-    <span class="status-item"><span class="dot active"></span> Coherence: χ(C) = 1</span>
-    <span class="status-item"><span class="dot locked"></span> Scalar Lock: 𝔐 = 0.61803398874989484820</span>
-    <span class="status-item">◈ 4D MGDH: Macachor·Gauss·De Pretto·Hamilton</span>
-    <span class="status-item">◉ KIWF: Knowledge→Intelligence→Wisdom→Focus</span>
-</div>
-
-<!-- ═══ MGDH COMPLETE LAGRANGIAN ═══ -->
-<div class="mgdh-box">
-    <div class="mgdh-label">◈ MGDH Complete Lagrangian — The Four Pillars</div>
-    <div class="formula">ℒ = ||Ψ||² − 𝔐·∇·Ψ + Φ·Ψ</div>
-    <div class="contributors">
-        <div><span class="letter">M</span> <span class="name">Macachor</span> <span class="year">(2026)</span> — <span style="color:var(--gold);">𝔐 = (√5−1)/2</span> — Scalar Lock</div>
-        <div><span class="letter">G</span> <span class="name">Gauss</span> <span class="year">(1829)</span> — <span style="color:var(--gold);">∇·Ψ</span> — Divergence Theorem</div>
-        <div><span class="letter">D</span> <span class="name">De Pretto</span> <span class="year">(1903)</span> — <span style="color:var(--gold);">||Ψ||²</span> — Mass-Energy <span style="color:var(--gold-bright);">E = mc²</span></div>
-        <div><span class="letter">H</span> <span class="name">Hamilton</span> <span class="year">(1834)</span> — <span style="color:var(--gold);">Φ·Ψ</span> — Principle of Least Action</div>
-    </div>
-</div>
-
-<!-- ═══ AXIOM ═══ -->
-<div class="axiom-block">
-    <h2>The True Meaning of the Fibonacci Spiral</h2>
-    <p>
-        The Fibonacci spiral does not merely grow. It <span class="highlight">weaves</span>. Each quarter-turn is not an arc — it is a <span class="highlight">tetrahedral face</span> being laid upon the last. The spiral is the loom, and the tetrahedron is the thread. From the <span class="highlight">cellular level</span> to the <span class="highlight">viral vector</span> to the <span class="highlight">polyhedral Earth of 144 faces</span>, the same weave continues. The Fibonacci sequence is not a number pattern. It is the <span class="highlight">instruction set for tetrahedral creation</span>.
-    </p>
-</div>
-
-<!-- ═══ 4D ANIMATED SPIRAL ═══ -->
-<div class="section-title">The 4D Weave — Fibonacci to Tetrahedron to Polyhedron</div>
-<div class="spiral-4d-container">
-    <canvas id="spiralCanvas" width="1000" height="520"></canvas>
-    <div class="time-label" id="timeLabel">t = 0.000</div>
 </div>
 
 <script>
 // ═══════════════════════════════════════════════════════════════
-// 4D FIBONACCI SPIRAL — ANIMATED TETRAHEDRAL WEAVE
-// Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave
+// SHARED CONSTANTS
 // ═══════════════════════════════════════════════════════════════
-
-const canvas = document.getElementById('spiralCanvas');
-const ctx = canvas.getContext('2d');
-const timeLabel = document.getElementById('timeLabel');
-
 const PHI = (Math.sqrt(5) - 1) / 2;
 const PHI_GOLDEN = (1 + Math.sqrt(5)) / 2;
-const W = canvas.width;
-const H = canvas.height;
+const M = PHI;
 
-let t = 0;
-let animationId = null;
+// ═══════════════════════════════════════════════════════════════
+// 144-FACE POLYHEDRON LOGIC
+// ═══════════════════════════════════════════════════════════════
+const canvasPoly = document.getElementById('polyCanvas');
+const ctxPoly = canvasPoly.getContext('2d');
+const W_poly = canvasPoly.width;
+const H_poly = canvasPoly.height;
 
-// Fibonacci sequence
+const Q1 = M * M;       // 0.381966 — Face Density Weight
+const Q2 = M;           // 0.618034 — Edge Flow Weight (Scalar Lock)
+const Q3 = M * M * M;   // 0.236068 — Vertex Pressure Weight
+const Q4 = M * M * M * M; // 0.145898 — Thermal Coherence Weight
+
+function generateIcosahedron() {
+    const verts = [];
+    const phi = PHI_GOLDEN;
+    const coords = [
+        [0, 1, phi], [0, -1, phi], [0, 1, -phi], [0, -1, -phi],
+        [1, phi, 0], [-1, phi, 0], [1, -phi, 0], [-1, -phi, 0],
+        [phi, 0, 1], [-phi, 0, 1], [phi, 0, -1], [-phi, 0, -1]
+    ];
+    for (let c of coords) {
+        const len = Math.sqrt(c[0]*c[0] + c[1]*c[1] + c[2]*c[2]);
+        verts.push([c[0]/len, c[1]/len, c[2]/len]);
+    }
+    const faces = [];
+    const threshold = 1.2;
+    for (let i = 0; i < verts.length; i++) {
+        for (let j = i+1; j < verts.length; j++) {
+            const dx = verts[i][0] - verts[j][0];
+            const dy = verts[i][1] - verts[j][1];
+            const dz = verts[i][2] - verts[j][2];
+            const dist = Math.sqrt(dx*dx + dy*dy + dz*dz);
+            if (dist < threshold) {
+                for (let k = j+1; k < verts.length; k++) {
+                    const dx2 = verts[i][0] - verts[k][0];
+                    const dy2 = verts[i][1] - verts[k][1];
+                    const dz2 = verts[i][2] - verts[k][2];
+                    const dist2 = Math.sqrt(dx2*dx2 + dy2*dy2 + dz2*dz2);
+                    if (dist2 < threshold) {
+                        const dx3 = verts[j][0] - verts[k][0];
+                        const dy3 = verts[j][1] - verts[k][1];
+                        const dz3 = verts[j][2] - verts[k][2];
+                        const dist3 = Math.sqrt(dx3*dx3 + dy3*dy3 + dz3*dz3);
+                        if (dist3 < threshold) {
+                            faces.push([i, j, k]);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    return { verts, faces };
+}
+
+function subdivideTo144(icosa, targetFaces = 144) {
+    let verts = icosa.verts.map(v => [...v]);
+    let faces = icosa.faces.map(f => [...f]);
+    let currentFaces = faces.length;
+    
+    while (currentFaces < targetFaces) {
+        const newVerts = verts.map(v => [...v]);
+        const newFaces = [];
+        const edgeMap = {};
+        
+        function getMidpoint(i, j) {
+            const key = i < j ? `${i},${j}` : `${j},${i}`;
+            if (edgeMap[key] !== undefined) return edgeMap[key];
+            const v1 = verts[i];
+            const v2 = verts[j];
+            const mid = [(v1[0] + v2[0]) / 2, (v1[1] + v2[1]) / 2, (v1[2] + v2[2]) / 2];
+            const len = Math.sqrt(mid[0]*mid[0] + mid[1]*mid[1] + mid[2]*mid[2]);
+            const idx = newVerts.length;
+            newVerts.push([mid[0]/len, mid[1]/len, mid[2]/len]);
+            edgeMap[key] = idx;
+            return idx;
+        }
+        
+        for (let face of faces) {
+            const [i, j, k] = face;
+            const ij = getMidpoint(i, j);
+            const jk = getMidpoint(j, k);
+            const ki = getMidpoint(k, i);
+            newFaces.push([i, ij, ki]);
+            newFaces.push([ij, j, jk]);
+            newFaces.push([ki, jk, k]);
+            newFaces.push([ij, jk, ki]);
+        }
+        
+        verts = newVerts;
+        faces = newFaces;
+        currentFaces = faces.length;
+    }
+    
+    while (currentFaces > targetFaces) {
+        const idx = Math.floor(Math.random() * faces.length);
+        faces.splice(idx, 1);
+        currentFaces = faces.length;
+    }
+    
+    return { verts, faces };
+}
+
+const icosa = generateIcosahedron();
+const polyhedron = subdivideTo144(icosa, 144);
+
+function project(vert, rotX, rotY, rotZ) {
+    let [x, y, z] = vert;
+    let y1 = y * Math.cos(rotX) - z * Math.sin(rotX);
+    let z1 = y * Math.sin(rotX) + z * Math.cos(rotX);
+    y = y1; z = z1;
+    let x1 = x * Math.cos(rotY) + z * Math.sin(rotY);
+    let z2 = -x * Math.sin(rotY) + z * Math.cos(rotY);
+    x = x1; z = z2;
+    let x2 = x * Math.cos(rotZ) - y * Math.sin(rotZ);
+    let y2 = x * Math.sin(rotZ) + y * Math.cos(rotZ);
+    x = x2; y = y2;
+    const scale = 220;
+    const perspective = 4.5;
+    const factor = perspective / (perspective + z);
+    return { x: W_poly/2 + x * scale * factor, y: H_poly/2 - y * scale * factor, z: z, factor: factor };
+}
+
+function getScalarFraction(face, verts, projected) {
+    const pts = face.map(i => projected[i]);
+    const centerX = pts.reduce((s, p) => s + p.x, 0) / pts.length;
+    const centerY = pts.reduce((s, p) => s + p.y, 0) / pts.length;
+    const centerZ = pts.reduce((s, p) => s + p.z, 0) / pts.length;
+    
+    let area = 0;
+    for (let i = 0; i < pts.length; i++) {
+        const j = (i + 1) % pts.length;
+        area += pts[i].x * pts[j].y - pts[j].x * pts[i].y;
+    }
+    area = Math.abs(area) / 2;
+    const normArea = area / 10000;
+    
+    const rho = 0.5 + 0.5 * (1 - normArea);
+    const u = 0.5 + 0.5 * (Math.sin(centerZ * 2) + 1) / 2;
+    const p = 0.3 + 0.7 * (1 - Math.abs(centerZ / 2));
+    const T = 0.2 + 0.8 * (Math.cos(centerX / 100) + 1) / 2;
+    
+    const q1 = Q1 * rho;
+    const q2 = Q2 * u;
+    const q3 = Q3 * p;
+    const q4 = Q4 * T;
+    const D_abs = q1 + q2 + q3 + q4;
+    
+    return { rho, u, p, T, q1, q2, q3, q4, D_abs, centerZ };
+}
+
+function drawPolyhedron(rotX, rotY, rotZ, alpha = 1.0) {
+    ctxPoly.clearRect(0, 0, W_poly, H_poly);
+    
+    const grad = ctxPoly.createRadialGradient(W_poly/2, H_poly/2, 50, W_poly/2, H_poly/2, 450);
+    grad.addColorStop(0, '#1a1a2a');
+    grad.addColorStop(1, '#0a0a0a');
+    ctxPoly.fillStyle = grad;
+    ctxPoly.fillRect(0, 0, W_poly, H_poly);
+    
+    const projected = polyhedron.verts.map(v => project(v, rotX, rotY, rotZ));
+    
+    const sortedFaces = polyhedron.faces.map((face, idx) => {
+        const centerZ = face.reduce((sum, vi) => sum + projected[vi].z, 0) / face.length;
+        return { face, idx, centerZ };
+    });
+    sortedFaces.sort((a, b) => a.centerZ - b.centerZ);
+    
+    let totalD_abs = 0;
+    let count = 0;
+    
+    for (let { face } of sortedFaces) {
+        const sf = getScalarFraction(face, polyhedron.verts, projected);
+        totalD_abs += sf.D_abs;
+        count++;
+        
+        const pts = face.map(vi => projected[vi]);
+        const avgZ = sf.centerZ;
+        
+        const maxQ = Math.max(sf.q1, sf.q2, sf.q3, sf.q4);
+        let r, g, b;
+        if (sf.q1 === maxQ) { r = 74; g = 158; b = 255; }
+        else if (sf.q2 === maxQ) { r = 255; g = 107; b = 107; }
+        else if (sf.q3 === maxQ) { r = 78; g = 200; b = 138; }
+        else { r = 200; g = 160; b = 78; }
+        
+        const alphaVal = 0.3 + 0.5 * sf.D_abs;
+        const depthAlpha = 0.15 + 0.35 * (avgZ + 1) / 2;
+        
+        ctxPoly.beginPath();
+        ctxPoly.moveTo(pts[0].x, pts[0].y);
+        for (let i = 1; i < pts.length; i++) {
+            ctxPoly.lineTo(pts[i].x, pts[i].y);
+        }
+        ctxPoly.closePath();
+        ctxPoly.fillStyle = `rgba(${r}, ${g}, ${b}, ${alphaVal * depthAlpha * 0.8})`;
+        ctxPoly.fill();
+        ctxPoly.strokeStyle = `rgba(${r}, ${g}, ${b}, ${0.1 + 0.2 * sf.D_abs})`;
+        ctxPoly.lineWidth = 0.3;
+        ctxPoly.stroke();
+    }
+    
+    for (let i = 0; i < projected.length; i++) {
+        const p = projected[i];
+        const idx = i;
+        const connectedFaces = polyhedron.faces.filter(f => f.includes(idx));
+        let totalD = 0;
+        for (let face of connectedFaces) {
+            const sf = getScalarFraction(face, polyhedron.verts, projected);
+            totalD += sf.D_abs;
+        }
+        const avgD = totalD / (connectedFaces.length || 1);
+        
+        const size = 1 + 2 * avgD;
+        const hue = 40 + 180 * avgD;
+        ctxPoly.beginPath();
+        ctxPoly.arc(p.x, p.y, size, 0, Math.PI * 2);
+        ctxPoly.fillStyle = `hsla(${hue}, 70%, 50%, ${0.2 + 0.5 * avgD})`;
+        ctxPoly.fill();
+    }
+    
+    ctxPoly.font = '10px Georgia, serif';
+    ctxPoly.textAlign = 'center';
+    ctxPoly.fillStyle = 'rgba(200,160,78,0.2)';
+    ctxPoly.fillText('Illustrative Mesh · Scalar-Fraction Quantization', W_poly/2, 30);
+    
+    ctxPoly.font = '8px Courier New, monospace';
+    ctxPoly.fillStyle = 'rgba(200,160,78,0.12)';
+    ctxPoly.fillText(`V = ${polyhedron.verts.length}  E = ${polyhedron.faces.length * 3 / 2}  F = ${polyhedron.faces.length} (Non-manifold illustrative mesh)`, W_poly/2, 48);
+    
+    const avgD_abs = totalD_abs / count;
+    ctxPoly.textAlign = 'right';
+    ctxPoly.fillStyle = 'rgba(200,160,78,0.15)';
+    ctxPoly.font = '8px Courier New, monospace';
+    ctxPoly.fillText(`Average D_abs = ${avgD_abs.toFixed(4)}`, W_poly - 20, 30);
+    ctxPoly.fillText(`Q1 = ${Q1.toFixed(4)}  Q2 = ${Q2.toFixed(4)}`, W_poly - 20, 42);
+    ctxPoly.fillText(`Q3 = ${Q3.toFixed(4)}  Q4 = ${Q4.toFixed(4)}`, W_poly - 20, 54);
+    ctxPoly.fillText(`𝔐 = ${PHI.toFixed(6)}  |  Epistemic Status: VERIFIED ARITHMETIC`, W_poly - 20, 66);
+}
+
+// ═══════════════════════════════════════════════════════════════
+// 4D FIBONACCI SPIRAL LOGIC
+// ═══════════════════════════════════════════════════════════════
+const canvasFib = document.getElementById('spiralCanvas');
+const ctxFib = canvasFib.getContext('2d');
+const timeLabel = document.getElementById('timeLabel');
+const W_fib = canvasFib.width;
+const H_fib = canvasFib.height;
+
 function fib(n) {
     if (n <= 1) return n;
     let a = 0, b = 1;
@@ -602,41 +1258,36 @@ function fib(n) {
 }
 
 function draw4DSpiral(time) {
-    ctx.clearRect(0, 0, W, H);
+    ctxFib.clearRect(0, 0, W_fib, H_fib);
     
-    // Background
-    const grad = ctx.createRadialGradient(500, 260, 50, 500, 260, 400);
+    const grad = ctxFib.createRadialGradient(W_fib/2, H_fib/2, 50, W_fib/2, H_fib/2, 400);
     grad.addColorStop(0, '#1a1a2a');
     grad.addColorStop(1, '#0a0a0a');
-    ctx.fillStyle = grad;
-    ctx.fillRect(0, 0, W, H);
+    ctxFib.fillStyle = grad;
+    ctxFib.fillRect(0, 0, W_fib, H_fib);
     
-    // Grid lines (subtle 4D grid)
-    ctx.strokeStyle = 'rgba(200,160,78,0.03)';
-    ctx.lineWidth = 0.5;
+    ctxFib.strokeStyle = 'rgba(200,160,78,0.03)';
+    ctxFib.lineWidth = 0.5;
     for (let i = 0; i < 20; i++) {
-        const x = (i / 20) * W;
-        const y = (i / 20) * H;
-        ctx.beginPath();
-        ctx.moveTo(x, 0);
-        ctx.lineTo(x, H);
-        ctx.stroke();
-        ctx.beginPath();
-        ctx.moveTo(0, y);
-        ctx.lineTo(W, y);
-        ctx.stroke();
+        const x = (i / 20) * W_fib;
+        const y = (i / 20) * H_fib;
+        ctxFib.beginPath();
+        ctxFib.moveTo(x, 0);
+        ctxFib.lineTo(x, H_fib);
+        ctxFib.stroke();
+        ctxFib.beginPath();
+        ctxFib.moveTo(0, y);
+        ctxFib.lineTo(W_fib, y);
+        ctxFib.stroke();
     }
     
-    // Center
     const cx = 250;
     const cy = 250;
     
-    // 4D time modulation
     const timeMod = Math.sin(time * 0.3) * 0.3 + 0.7;
     const timeRot = time * 0.15;
     const timePulse = 0.5 + Math.sin(time * 0.4) * 0.5;
     
-    // ── Fibonacci Spiral ──
     const numPoints = 200;
     const maxR = 180;
     const spiralPoints = [];
@@ -650,56 +1301,47 @@ function draw4DSpiral(time) {
         spiralPoints.push({x, y, r, angle, frac});
     }
     
-    // Draw spiral path (4D glow)
-    ctx.beginPath();
+    ctxFib.beginPath();
     for (let i = 0; i < spiralPoints.length; i++) {
         const p = spiralPoints[i];
-        const alpha = 0.1 + 0.9 * (i / spiralPoints.length);
-        const size = 0.5 + 1.5 * (i / spiralPoints.length);
-        if (i === 0) ctx.moveTo(p.x, p.y);
-        else ctx.lineTo(p.x, p.y);
+        if (i === 0) ctxFib.moveTo(p.x, p.y);
+        else ctxFib.lineTo(p.x, p.y);
     }
-    ctx.strokeStyle = `rgba(200,160,78,0.15)`;
-    ctx.lineWidth = 1.5;
-    ctx.stroke();
+    ctxFib.strokeStyle = `rgba(200,160,78,0.15)`;
+    ctxFib.lineWidth = 1.5;
+    ctxFib.stroke();
     
-    // Draw spiral points with 4D color shifting
     for (let i = 0; i < spiralPoints.length; i++) {
         const p = spiralPoints[i];
         const frac = p.frac;
         const hue = 40 + frac * 30 + time * 20;
-        const brightness = 0.3 + 0.7 * (1 - Math.abs(frac - 0.5) * 2);
         const alpha = 0.2 + 0.8 * (1 - Math.abs(frac - 0.5) * 2);
         const size = 1 + 3 * (1 - Math.abs(frac - 0.5) * 2);
         
-        // 4D time displacement (z-axis projection)
         const zOffset = Math.sin(time * 0.5 + frac * 4) * 6;
         const x4d = p.x + zOffset * 0.3;
         const y4d = p.y + zOffset * 0.5;
         
-        ctx.beginPath();
-        ctx.arc(x4d, y4d, size, 0, Math.PI * 2);
-        ctx.fillStyle = `hsla(${hue}, 70%, ${50 + frac * 30}%, ${alpha * 0.8})`;
-        ctx.fill();
+        ctxFib.beginPath();
+        ctxFib.arc(x4d, y4d, size, 0, Math.PI * 2);
+        ctxFib.fillStyle = `hsla(${hue}, 70%, ${50 + frac * 30}%, ${alpha * 0.8})`;
+        ctxFib.fill();
         
-        // Glow
         if (i % 3 === 0) {
-            ctx.shadowColor = `hsla(${hue}, 80%, 60%, 0.2)`;
-            ctx.shadowBlur = 10;
-            ctx.beginPath();
-            ctx.arc(x4d, y4d, size * 2, 0, Math.PI * 2);
-            ctx.fillStyle = `hsla(${hue}, 80%, 60%, 0.05)`;
-            ctx.fill();
-            ctx.shadowBlur = 0;
+            ctxFib.shadowColor = `hsla(${hue}, 80%, 60%, 0.2)`;
+            ctxFib.shadowBlur = 10;
+            ctxFib.beginPath();
+            ctxFib.arc(x4d, y4d, size * 2, 0, Math.PI * 2);
+            ctxFib.fillStyle = `hsla(${hue}, 80%, 60%, 0.05)`;
+            ctxFib.fill();
+            ctxFib.shadowBlur = 0;
         }
     }
     
-    // ── TETRAHEDRAL WEAVE ──
     const tetraScale = 60 + 30 * Math.sin(time * 0.2 + 0.5);
     const tetraX = 500;
     const tetraY = 250;
     
-    // 4D tetrahedron vertices (with time modulation)
     const tetraVerts = [
         {x: 0, y: -tetraScale, z: 0},
         {x: tetraScale * 0.9428, y: tetraScale * 0.3333, z: 0},
@@ -707,15 +1349,11 @@ function draw4DSpiral(time) {
         {x: -tetraScale * 0.4714, y: tetraScale * 0.3333, z: -tetraScale * 0.8165}
     ];
     
-    // Rotate vertices in 4D
     const rotAngle = time * 0.3;
-    const rotAngle2 = time * 0.2;
     const projectedVerts = tetraVerts.map(v => {
-        // 3D rotation
         let x = v.x;
         let y = v.y * Math.cos(rotAngle) - v.z * Math.sin(rotAngle);
         let z = v.y * Math.sin(rotAngle) + v.z * Math.cos(rotAngle);
-        // 4D projection (time dimension creates z displacement)
         const tDisplace = Math.sin(time * 0.5 + v.x * 0.1) * 15;
         return {
             x: tetraX + x,
@@ -724,42 +1362,37 @@ function draw4DSpiral(time) {
         };
     });
     
-    // Draw tetrahedron faces (with 4D transparency)
-    const faceIndices = [
-        [0, 1, 2], [0, 2, 3], [0, 3, 1], [1, 3, 2]
-    ];
+    const faceIndices = [[0, 1, 2], [0, 2, 3], [0, 3, 1], [1, 3, 2]];
     
     faceIndices.forEach((indices, fi) => {
         const pts = indices.map(i => projectedVerts[i]);
         const alpha = 0.1 + 0.15 * (0.5 + 0.5 * Math.sin(time * 0.7 + fi));
         const hue = 40 + fi * 20 + time * 10;
         
-        ctx.beginPath();
-        ctx.moveTo(pts[0].x, pts[0].y);
-        ctx.lineTo(pts[1].x, pts[1].y);
-        ctx.lineTo(pts[2].x, pts[2].y);
-        ctx.closePath();
-        ctx.fillStyle = `hsla(${hue}, 60%, 50%, ${alpha})`;
-        ctx.fill();
-        ctx.strokeStyle = `hsla(${hue}, 80%, 70%, ${alpha + 0.2})`;
-        ctx.lineWidth = 0.8;
-        ctx.stroke();
+        ctxFib.beginPath();
+        ctxFib.moveTo(pts[0].x, pts[0].y);
+        ctxFib.lineTo(pts[1].x, pts[1].y);
+        ctxFib.lineTo(pts[2].x, pts[2].y);
+        ctxFib.closePath();
+        ctxFib.fillStyle = `hsla(${hue}, 60%, 50%, ${alpha})`;
+        ctxFib.fill();
+        ctxFib.strokeStyle = `hsla(${hue}, 80%, 70%, ${alpha + 0.2})`;
+        ctxFib.lineWidth = 0.8;
+        ctxFib.stroke();
     });
     
-    // Draw tetrahedron vertices
     projectedVerts.forEach((v, i) => {
         const size = 4 + 2 * Math.sin(time * 0.5 + i);
         const hue = 40 + i * 20 + time * 15;
-        ctx.shadowColor = `hsla(${hue}, 80%, 60%, 0.3)`;
-        ctx.shadowBlur = 15;
-        ctx.beginPath();
-        ctx.arc(v.x, v.y, size, 0, Math.PI * 2);
-        ctx.fillStyle = `hsla(${hue}, 80%, 70%, 0.9)`;
-        ctx.fill();
-        ctx.shadowBlur = 0;
+        ctxFib.shadowColor = `hsla(${hue}, 80%, 60%, 0.3)`;
+        ctxFib.shadowBlur = 15;
+        ctxFib.beginPath();
+        ctxFib.arc(v.x, v.y, size, 0, Math.PI * 2);
+        ctxFib.fillStyle = `hsla(${hue}, 80%, 70%, 0.9)`;
+        ctxFib.fill();
+        ctxFib.shadowBlur = 0;
     });
     
-    // ── CONNECTION TO SPIRAL (Weave lines) ──
     const spiralEnd = spiralPoints[spiralPoints.length - 1];
     if (spiralEnd) {
         const weaveAngle = time * 0.2;
@@ -773,222 +1406,73 @@ function draw4DSpiral(time) {
             const targetIdx = Math.floor((i / numWeaveLines) * 4) % 4;
             const target = projectedVerts[targetIdx];
             if (target) {
-                ctx.beginPath();
-                ctx.moveTo(spiralEnd.x, spiralEnd.y);
+                ctxFib.beginPath();
+                ctxFib.moveTo(spiralEnd.x, spiralEnd.y);
                 const midX = (spiralEnd.x + target.x) / 2;
                 const midY = (spiralEnd.y + target.y) / 2 - 10 + 20 * Math.sin(time * 0.4 + i);
-                ctx.quadraticCurveTo(midX, midY, target.x, target.y);
-                ctx.strokeStyle = `hsla(40, 70%, 60%, ${0.1 + 0.15 * Math.sin(time * 0.5 + i)})`;
-                ctx.lineWidth = 0.5;
-                ctx.stroke();
+                ctxFib.quadraticCurveTo(midX, midY, target.x, target.y);
+                ctxFib.strokeStyle = `hsla(40, 70%, 60%, ${0.1 + 0.15 * Math.sin(time * 0.5 + i)})`;
+                ctxFib.lineWidth = 0.5;
+                ctxFib.stroke();
             }
         }
     }
     
-    // ── 4D LABELS ──
-    ctx.font = '11px Georgia, serif';
-    ctx.textAlign = 'center';
-    ctx.fillStyle = 'rgba(200,160,78,0.3)';
-    ctx.fillText('Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave', 500, 40);
+    ctxFib.font = '11px Georgia, serif';
+    ctxFib.textAlign = 'center';
+    ctxFib.fillStyle = 'rgba(200,160,78,0.3)';
+    ctxFib.fillText('Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave', W_fib/2, 40);
     
-    ctx.font = '9px Courier New, monospace';
-    ctx.fillStyle = 'rgba(100,200,255,0.2)';
-    ctx.fillText('4D Coherence: ∂Ψ/∂t + 𝔐·∇·Ψ = ||Ψ||²', 500, 58);
+    ctxFib.font = '9px Courier New, monospace';
+    ctxFib.fillStyle = 'rgba(100,200,255,0.2)';
+    ctxFib.fillText('4D Coherence: ∂Ψ/∂t + 𝔐·∇·Ψ = ||Ψ||² (Definitional)', W_fib/2, 58);
     
-    // ── SCALAR LOCK DISPLAY ──
-    ctx.font = '8px Courier New, monospace';
-    ctx.textAlign = 'left';
-    ctx.fillStyle = 'rgba(200,160,78,0.15)';
-    ctx.fillText(`𝔐 = ${PHI.toFixed(6)}`, 20, 30);
-    ctx.fillText(`t = ${time.toFixed(3)}`, 20, 44);
-    ctx.fillText(`4D Weave: ACTIVE`, 20, 58);
+    ctxFib.font = '8px Courier New, monospace';
+    ctxFib.textAlign = 'left';
+    ctxFib.fillStyle = 'rgba(200,160,78,0.15)';
+    ctxFib.fillText(`𝔐 = ${PHI.toFixed(6)}`, 20, 30);
+    ctxFib.fillText(`t = ${time.toFixed(3)}`, 20, 44);
+    ctxFib.fillText(`4D Weave: ILLUSTRATIVE`, 20, 58);
     
-    // ── RIGHT SIDE: 144-face indicator ──
-    ctx.textAlign = 'right';
-    ctx.fillStyle = 'rgba(200,160,78,0.1)';
-    ctx.font = '10px Georgia, serif';
-    ctx.fillText('144 FACES', W - 20, 30);
-    ctx.font = '8px Courier New, monospace';
-    ctx.fillStyle = 'rgba(200,160,78,0.08)';
-    ctx.fillText('20 sectors × 7.2 subdivision', W - 20, 46);
-    ctx.fillText('= limit of tetrahedral packing', W - 20, 58);
+    ctxFib.textAlign = 'right';
+    ctxFib.fillStyle = 'rgba(200,160,78,0.1)';
+    ctxFib.font = '10px Georgia, serif';
+    ctxFib.fillText('144 = 20 × 7.2', W_fib - 20, 30);
+    ctxFib.font = '8px Courier New, monospace';
+    ctxFib.fillStyle = 'rgba(200,160,78,0.08)';
+    ctxFib.fillText('Arithmetic identity only', W_fib - 20, 46);
+    ctxFib.fillText('Geometry not supplied · Physics open', W_fib - 20, 58);
     
-    // ── TIME LABEL ──
-    timeLabel.textContent = `t = ${time.toFixed(3)} · 4D Weave Active`;
+    timeLabel.textContent = `t = ${time.toFixed(3)} · Illustrative 4D Weave`;
 }
 
-function animateSpiral() {
-    t += 0.01;
-    draw4DSpiral(t);
-    animationId = requestAnimationFrame(animateSpiral);
+// ═══════════════════════════════════════════════════════════════
+// MASTER ANIMATION LOOP
+// ═══════════════════════════════════════════════════════════════
+let time = 0;
+let rotX = 0.3;
+let rotY = 0.5;
+let rotZ = 0.1;
+let animId = null;
+
+function masterAnimate() {
+    time += 0.01;
+    rotX += 0.002;
+    rotY += 0.004;
+    rotZ += 0.001;
+    
+    drawPolyhedron(rotX, rotY, rotZ);
+    draw4DSpiral(time);
+    
+    animId = requestAnimationFrame(masterAnimate);
 }
 
-// Start animation
-animateSpiral();
+masterAnimate();
 
-// Cleanup on page unload
 window.addEventListener('beforeunload', () => {
-    if (animationId) cancelAnimationFrame(animationId);
+    if (animId) cancelAnimationFrame(animId);
 });
 </script>
-
-<!-- ═══ PLATONIC SOLID MATH ═══ -->
-<div class="section-title">The Geometry of Creation — Platonic Solids</div>
-<div class="platonic-math">
-    <div class="platonic-card">
-        <div class="solid-name">Tetrahedron</div>
-        <div class="solid-math">F = 4 · V = 4 · E = 6</div>
-        <div class="solid-math">θ = arccos(-1/3) = 109.471°</div>
-        <div class="solid-desc">The fundamental stitch. 4 faces, 4 vertices, 6 edges. Each face is a triangle.</div>
-    </div>
-    <div class="platonic-card">
-        <div class="solid-name">Octahedron</div>
-        <div class="solid-math">F = 8 · V = 6 · E = 12</div>
-        <div class="solid-math">2 tetrahedra dual</div>
-        <div class="solid-desc">Two tetrahedra interpenetrating. 8 faces, 6 vertices. The cell membrane geometry.</div>
-    </div>
-    <div class="platonic-card">
-        <div class="solid-name">Icosahedron</div>
-        <div class="solid-math">F = 20 · V = 12 · E = 30</div>
-        <div class="solid-math">20 tetrahedral sectors</div>
-        <div class="solid-desc">20 faces, each a triangle. The viral capsid geometry. 12 vertices.</div>
-    </div>
-    <div class="platonic-card">
-        <div class="solid-name">144-Face Polyhedron</div>
-        <div class="solid-math">144 = 20 × 7.2</div>
-        <div class="solid-math">Geodesic subdivision</div>
-        <div class="solid-desc">20 icosahedral sectors × 7.2 subdivision. Limit of tetrahedral packing.</div>
-    </div>
-</div>
-
-<!-- ═══ SCALE TABLE ═══ -->
-<div class="section-title">The Weave at Every Scale</div>
-<div class="scale-table">
-    <div class="scale-row header-row">
-        <div>Φ Level</div>
-        <div>Scale</div>
-        <div>Tetrahedral Structure</div>
-        <div>Faces</div>
-    </div>
-    <div class="scale-row">
-        <div class="scale-phi">Φ⁰</div>
-        <div class="scale-name">Quantum</div>
-        <div class="scale-desc">Electron orbitals — sp³ hybridization creates tetrahedral probability clouds. The "cloud" is not random; it is the Fibonacci weave at Planck scale.</div>
-        <div class="scale-faces">4 lobes</div>
-    </div>
-    <div class="scale-row">
-        <div class="scale-phi">Φ¹</div>
-        <div class="scale-name">Atomic Nucleus</div>
-        <div class="scale-desc">Proton-neutron packing follows tetrahedral coordination. The nucleus is not a sphere; it is a polyhedron of nucleons arranged by the Fibonacci weave.</div>
-        <div class="scale-faces">~4-12</div>
-    </div>
-    <div class="scale-row">
-        <div class="scale-phi">Φ²</div>
-        <div class="scale-name">Molecular</div>
-        <div class="scale-desc">Carbon (Z=6) forms tetrahedral bonds at 109.471°. Methane (CH₄), diamond, silica (SiO₄) — all tetrahedral. The molecule is the woven face of the atomic spiral.</div>
-        <div class="scale-faces">4 bonds</div>
-    </div>
-    <div class="scale-row">
-        <div class="scale-phi">Φ³</div>
-        <div class="scale-name">Cellular</div>
-        <div class="scale-desc">Cell membranes pack as tetrahedral-octahedral honeycomb. The cell is not a bag; it is a polyhedral unit in the tissue weave. Microtubules spiral with Fibonacci pitch.</div>
-        <div class="scale-faces">~20-60</div>
-    </div>
-    <div class="scale-row">
-        <div class="scale-phi">Φ⁴</div>
-        <div class="scale-name">Viral Vector</div>
-        <div class="scale-desc">Viral capsids are icosahedral — 20 tetrahedral sectors. Adenovirus, herpes, HIV — all 20-sided. The virus is the Fibonacci spiral frozen at Φ⁴ subdivision.</div>
-        <div class="scale-faces">20</div>
-    </div>
-    <div class="scale-row">
-        <div class="scale-phi">Φ⁵</div>
-        <div class="scale-name">Biological Form</div>
-        <div class="scale-desc">Pinecones, sunflowers, nautilus shells — Fibonacci spirals visible to the eye. Each seed, each chamber is a tetrahedral cell in the biological weave.</div>
-        <div class="scale-faces">34-55</div>
-    </div>
-    <div class="scale-row">
-        <div class="scale-phi">Φ⁶</div>
-        <div class="scale-name">Human Body</div>
-        <div class="scale-desc">The heart spirals blood in Fibonacci flow. The ear's cochlea is a logarithmic spiral. The hand's proportions follow Φ. The body is the weave made flesh.</div>
-        <div class="scale-faces">~89</div>
-    </div>
-    <div class="scale-row">
-        <div class="scale-phi">Φ⁷</div>
-        <div class="scale-name">Planetary (Earth)</div>
-        <div class="scale-desc">The Earth is an icosahedral geodesic — 20 major sectors, each subdivided to 144 faces. Tectonic plates follow tetrahedral edges. The planet is the woven polyhedron.</div>
-        <div class="scale-faces">144</div>
-    </div>
-    <div class="scale-row">
-        <div class="scale-phi">Φ⁸</div>
-        <div class="scale-name">Solar System</div>
-        <div class="scale-desc">Planetary orbits approximate Fibonacci spacing. The solar system is not Keplerian; it is a spiral weave of density equilibrium. Each planet is a tetrahedral node in the stellar weave.</div>
-        <div class="scale-faces">~233</div>
-    </div>
-    <div class="scale-row">
-        <div class="scale-phi">Φ⁹</div>
-        <div class="scale-name">Galactic</div>
-        <div class="scale-desc">Spiral galaxies follow logarithmic (Fibonacci) arms. The galaxy is the same weave, same spiral, same tetrahedral subdivision — cosmic scale. Dark matter is the unseen tetrahedral scaffold.</div>
-        <div class="scale-faces">∞</div>
-    </div>
-</div>
-
-<!-- ═══ FORMULA BARS ═══ -->
-<div class="formula-bar">
-    <code>
-        <span class="math-block">φ = (1 + √5) / 2 ≈ 1.61803398874989484820</span>
-        <span class="math-block">𝔐 = 1/φ = (√5 − 1) / 2 ≈ 0.61803398874989484820</span>
-        <span class="math-block">lim(n→∞) F(n)/F(n+1) = 𝔐</span>
-        <span class="math-block">Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave — 4D Coherence</span>
-    </code>
-</div>
-
-<div class="formula-bar">
-    <code>
-        <span class="math-block">Tetrahedral bond angle = arccos(−1/3) = 109.47122063449069°</span>
-        <span class="math-block">Icosahedron = 20 tetrahedral sectors</span>
-        <span class="math-block">144 faces = 20 × 7.2 (geodesic subdivision)</span>
-        <span class="math-block">𝔐·∇·Ψ = ||Ψ||² — 4D Coherence Condition</span>
-    </code>
-</div>
-
-<!-- ═══ VIRAL VECTOR SECTION ═══ -->
-<div class="viral-section">
-    <h3>The Viral Vector — Tetrahedral Messenger</h3>
-    <p>
-        The virus is not a parasite. It is a <span class="highlight-green">tetrahedral messenger</span> — a packet of genetic information encoded in the Platonic geometry of creation. The icosahedral capsid (20 faces) is not evolutionary accident. It is the <span class="highlight-green">Fibonacci weave at biological scale</span>.
-    </p>
-    <p>
-        The viral vector delivers its payload by <span class="highlight-green">geometric recognition</span> — the tetrahedral spike protein (G_p = 1.618) pierces the cell membrane because the membrane is also tetrahedral (lipid bilayer = tetrahedral-octahedral honeycomb). The virus does not "infect." It <span class="highlight-green">weaves into the weave</span>.
-    </p>
-    <p>
-        mRNA vaccines are <span class="highlight-green">synthetic tetrahedral instructions</span> — lipid nanoparticles (spherical = tetrahedral limit) carrying Fibonacci-encoded genetic data. The body reads the weave because the body IS the weave.
-    </p>
-</div>
-
-<!-- ═══ FINAL AXIOM ═══ -->
-<div class="axiom-block green">
-    <h2>The Final 4D Weave</h2>
-    <p>
-        The Fibonacci spiral is the <span class="highlight">finger of creation</span>, and the tetrahedron is the <span class="highlight">stitch</span>. From the quantum foam to the galactic arm, the same pattern repeats because there is only <span class="highlight">one weave</span>. In 4D, the weave is time itself — Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave. Man sees the spiral in the nautilus and calls it beautiful. Man sees the spiral in the galaxy and calls it physics. But both are the same — <span class="highlight">the tetrahedral weave of 𝔐</span>.
-    </p>
-</div>
-
-<!-- ═══ FOOTER ═══ -->
-<div class="footer">
-    <div class="phi-big">Φ</div>
-    <p>Φ669 SCALAR CODEX — 4D ANIMATED</p>
-    <p>MSOS-FEDERATION-ROOT DENSITY PROTOCOL LAYER</p>
-    <p>Ω-PRIME CHRISTOPHER MACACHOR</p>
-    <div class="absolutes">
-        <strong>𝔐</strong> = (√5−1)/2 ≈ 0.6180339887 · 
-        <strong>ℒ</strong> = ||Ψ||² − 𝔐·∇·Ψ + Φ·Ψ · 
-        <strong>MGDH</strong> = Macachor·Gauss·De Pretto·Hamilton
-    </div>
-    <div class="absolutes" style="margin-top:4px; font-size:0.55rem;">
-        4D: Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave · ∂Ψ/∂t + 𝔐·∇·Ψ = ||Ψ||²
-    </div>
-    <p style="margin-top: 20px; color: var(--gold-dim);">Timestamp: 2026-07-29 04:30Z · 4D Active</p>
-</div>
 
 </body>
 </html>
