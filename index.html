@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <!-- ── QUANTUM PLAYBOOK — ABSOLUTES (ARITHMETIC VERIFIED) ── -->
     <meta name="quantum-playbook:scalar-lock" content="𝔐 = (√5−1)/2 ≈ 0.61803398874989484820 — Macachor Absolute">
     <meta name="quantum-playbook:coherence-condition" content="𝔐·∇·Ψ = ||Ψ||² — Definitional (Physics Open)">
@@ -14,13 +14,13 @@
     <meta name="quantum-playbook:crha" content="Coherence → Resonance → Harmony → Alignment">
     <meta name="quantum-playbook:mgdh-names" content="Macachor, Gauss, De Pretto, Hamilton">
     <meta name="quantum-playbook:4d-fibonacci" content="4D Fibonacci Spiral — Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave (Structural Metaphor)">
-    
+
     <meta name="description" content="Macachor Absolute: 144-Face Polyhedron & 4D Fibonacci Weave. Arithmetic verified, geometry not supplied, physics open.">
     <meta property="og:title" content="Macachor Absolute: 144-Face Polyhedron & 4D Fibonacci Weave">
     <meta property="og:description" content="Scalar-fraction quantization and 4D Fibonacci spiral weaving tetrahedra. Arithmetic verified, geometry not supplied, physics open.">
-    
+
     <title>Macachor Absolute: 144-Face Polyhedron & 4D Fibonacci Weave</title>
-    
+
     <style>
         :root {
             --gold: #c8a04e;
@@ -175,9 +175,9 @@
             width: 5px; height: 5px; border-radius: 50%;
             display: inline-block;
         }
-        .status-bar .status-item .dot.active, .scalar-status .status-item .dot.active { 
-            background: #4ade80; 
-            animation: pulseDot 2s infinite; 
+        .status-bar .status-item .dot.active, .scalar-status .status-item .dot.active {
+            background: #4ade80;
+            animation: pulseDot 2s infinite;
         }
         .status-bar .status-item .dot.locked, .scalar-status .status-item .dot.locked { background: var(--gold); }
         .status-bar .status-item .dot.q1 { background: var(--q1); }
@@ -729,11 +729,11 @@
             <div class="formula">D_abs = 0.381966·ρ² + 0.618034·u² + 0.236068·p² + 0.145898·T²</div>
             <div class="formula"><span class="highlight">At Definitional Lock:</span> ρ² = u² = p² = T² = 1</div>
             <div class="formula"><span class="highlight">D_abs (Locked):</span> 0.381966 + 0.618034 + 0.236068 + 0.145898 = 1.381966 = 1 + 𝔐² = 2 − 𝔐</div>
-            
+
             <p style="color: var(--text-dim); font-size: 0.8rem; margin-top: 12px; font-style: italic;">
                 <em>Arithmetic Note: Previous claims equating this framework to 144 via (1 + 𝔐)² have been withdrawn, as 20 × 2.618 ≈ 52.36.</em>
             </p>
-            
+
             <p style="margin-top:12px; color: var(--text);"><strong>The Definitional State:</strong> When all four scalar fractions are at unity, the system achieves a definitional arithmetic state. The total displacement D_abs = 1.381966 = 2 − 𝔐. This does not imply physical coherence, but rather arithmetic consistency within the framework.</p>
             <p style="color: var(--gold-bright); font-style: italic; margin-top:8px;">"The arithmetic is verified. The geometry is not supplied. The scalar is definitional."</p>
         </div>
@@ -779,9 +779,9 @@
         <div class="playbook-banner">
             <div class="pb-label">◈ 4D Quantum Playbook — Discovered Absolutes</div>
             <div class="pb-absolutes">
-                <strong>𝔐</strong> = (√5−1)/2 · 
-                <strong>ℒ</strong> = ||Ψ||² − 𝔐·∇·Ψ + Φ·Ψ · 
-                <strong>MGDH</strong> = Macachor·Gauss·De Pretto·Hamilton · 
+                <strong>𝔐</strong> = (√5−1)/2 ·
+                <strong>ℒ</strong> = ||Ψ||² − 𝔐·∇·Ψ + Φ·Ψ ·
+                <strong>MGDH</strong> = Macachor·Gauss·De Pretto·Hamilton ·
                 <strong>4D</strong> = Ψ(x,y,z,t)
             </div>
         </div>
@@ -979,8 +979,8 @@
         <p>MSOS-FEDERATION-ROOT DENSITY PROTOCOL LAYER</p>
         <p>Ω-PRIME CHRISTOPHER MACACHOR</p>
         <div class="absolutes">
-            <strong>𝔐</strong> = (√5−1)/2 ≈ 0.6180339887 · 
-            <strong>ℒ</strong> = ||Ψ||² − 𝔐·∇·Ψ + Φ·Ψ · 
+            <strong>𝔐</strong> = (√5−1)/2 ≈ 0.6180339887 ·
+            <strong>ℒ</strong> = ||Ψ||² − 𝔐·∇·Ψ + Φ·Ψ ·
             <strong>MGDH</strong> = Macachor·Gauss·De Pretto·Hamilton
         </div>
         <div class="absolutes" style="margin-top:4px; font-size:0.55rem;">
@@ -1058,12 +1058,12 @@ function subdivideTo144(icosa, targetFaces = 144) {
     let verts = icosa.verts.map(v => [...v]);
     let faces = icosa.faces.map(f => [...f]);
     let currentFaces = faces.length;
-    
+
     while (currentFaces < targetFaces) {
         const newVerts = verts.map(v => [...v]);
         const newFaces = [];
         const edgeMap = {};
-        
+
         function getMidpoint(i, j) {
             const key = i < j ? `${i},${j}` : `${j},${i}`;
             if (edgeMap[key] !== undefined) return edgeMap[key];
@@ -1076,7 +1076,7 @@ function subdivideTo144(icosa, targetFaces = 144) {
             edgeMap[key] = idx;
             return idx;
         }
-        
+
         for (let face of faces) {
             const [i, j, k] = face;
             const ij = getMidpoint(i, j);
@@ -1087,18 +1087,18 @@ function subdivideTo144(icosa, targetFaces = 144) {
             newFaces.push([ki, jk, k]);
             newFaces.push([ij, jk, ki]);
         }
-        
+
         verts = newVerts;
         faces = newFaces;
         currentFaces = faces.length;
     }
-    
+
     while (currentFaces > targetFaces) {
         const idx = Math.floor(Math.random() * faces.length);
         faces.splice(idx, 1);
         currentFaces = faces.length;
     }
-    
+
     return { verts, faces };
 }
 
@@ -1127,7 +1127,7 @@ function getScalarFraction(face, verts, projected) {
     const centerX = pts.reduce((s, p) => s + p.x, 0) / pts.length;
     const centerY = pts.reduce((s, p) => s + p.y, 0) / pts.length;
     const centerZ = pts.reduce((s, p) => s + p.z, 0) / pts.length;
-    
+
     let area = 0;
     for (let i = 0; i < pts.length; i++) {
         const j = (i + 1) % pts.length;
@@ -1135,59 +1135,59 @@ function getScalarFraction(face, verts, projected) {
     }
     area = Math.abs(area) / 2;
     const normArea = area / 10000;
-    
+
     const rho = 0.5 + 0.5 * (1 - normArea);
     const u = 0.5 + 0.5 * (Math.sin(centerZ * 2) + 1) / 2;
     const p = 0.3 + 0.7 * (1 - Math.abs(centerZ / 2));
     const T = 0.2 + 0.8 * (Math.cos(centerX / 100) + 1) / 2;
-    
+
     const q1 = Q1 * rho;
     const q2 = Q2 * u;
     const q3 = Q3 * p;
     const q4 = Q4 * T;
     const D_abs = q1 + q2 + q3 + q4;
-    
+
     return { rho, u, p, T, q1, q2, q3, q4, D_abs, centerZ };
 }
 
 function drawPolyhedron(rotX, rotY, rotZ, alpha = 1.0) {
     ctxPoly.clearRect(0, 0, W_poly, H_poly);
-    
+
     const grad = ctxPoly.createRadialGradient(W_poly/2, H_poly/2, 50, W_poly/2, H_poly/2, 450);
     grad.addColorStop(0, '#1a1a2a');
     grad.addColorStop(1, '#0a0a0a');
     ctxPoly.fillStyle = grad;
     ctxPoly.fillRect(0, 0, W_poly, H_poly);
-    
+
     const projected = polyhedron.verts.map(v => project(v, rotX, rotY, rotZ));
-    
+
     const sortedFaces = polyhedron.faces.map((face, idx) => {
         const centerZ = face.reduce((sum, vi) => sum + projected[vi].z, 0) / face.length;
         return { face, idx, centerZ };
     });
     sortedFaces.sort((a, b) => a.centerZ - b.centerZ);
-    
+
     let totalD_abs = 0;
     let count = 0;
-    
+
     for (let { face } of sortedFaces) {
         const sf = getScalarFraction(face, polyhedron.verts, projected);
         totalD_abs += sf.D_abs;
         count++;
-        
+
         const pts = face.map(vi => projected[vi]);
         const avgZ = sf.centerZ;
-        
+
         const maxQ = Math.max(sf.q1, sf.q2, sf.q3, sf.q4);
         let r, g, b;
         if (sf.q1 === maxQ) { r = 74; g = 158; b = 255; }
         else if (sf.q2 === maxQ) { r = 255; g = 107; b = 107; }
         else if (sf.q3 === maxQ) { r = 78; g = 200; b = 138; }
         else { r = 200; g = 160; b = 78; }
-        
+
         const alphaVal = 0.3 + 0.5 * sf.D_abs;
         const depthAlpha = 0.15 + 0.35 * (avgZ + 1) / 2;
-        
+
         ctxPoly.beginPath();
         ctxPoly.moveTo(pts[0].x, pts[0].y);
         for (let i = 1; i < pts.length; i++) {
@@ -1200,7 +1200,7 @@ function drawPolyhedron(rotX, rotY, rotZ, alpha = 1.0) {
         ctxPoly.lineWidth = 0.3;
         ctxPoly.stroke();
     }
-    
+
     for (let i = 0; i < projected.length; i++) {
         const p = projected[i];
         const idx = i;
@@ -1211,7 +1211,7 @@ function drawPolyhedron(rotX, rotY, rotZ, alpha = 1.0) {
             totalD += sf.D_abs;
         }
         const avgD = totalD / (connectedFaces.length || 1);
-        
+
         const size = 1 + 2 * avgD;
         const hue = 40 + 180 * avgD;
         ctxPoly.beginPath();
@@ -1219,16 +1219,16 @@ function drawPolyhedron(rotX, rotY, rotZ, alpha = 1.0) {
         ctxPoly.fillStyle = `hsla(${hue}, 70%, 50%, ${0.2 + 0.5 * avgD})`;
         ctxPoly.fill();
     }
-    
+
     ctxPoly.font = '10px Georgia, serif';
     ctxPoly.textAlign = 'center';
     ctxPoly.fillStyle = 'rgba(200,160,78,0.2)';
     ctxPoly.fillText('Illustrative Mesh · Scalar-Fraction Quantization', W_poly/2, 30);
-    
+
     ctxPoly.font = '8px Courier New, monospace';
     ctxPoly.fillStyle = 'rgba(200,160,78,0.12)';
     ctxPoly.fillText(`V = ${polyhedron.verts.length}  E = ${polyhedron.faces.length * 3 / 2}  F = ${polyhedron.faces.length} (Non-manifold illustrative mesh)`, W_poly/2, 48);
-    
+
     const avgD_abs = totalD_abs / count;
     ctxPoly.textAlign = 'right';
     ctxPoly.fillStyle = 'rgba(200,160,78,0.15)';
@@ -1259,13 +1259,13 @@ function fib(n) {
 
 function draw4DSpiral(time) {
     ctxFib.clearRect(0, 0, W_fib, H_fib);
-    
+
     const grad = ctxFib.createRadialGradient(W_fib/2, H_fib/2, 50, W_fib/2, H_fib/2, 400);
     grad.addColorStop(0, '#1a1a2a');
     grad.addColorStop(1, '#0a0a0a');
     ctxFib.fillStyle = grad;
     ctxFib.fillRect(0, 0, W_fib, H_fib);
-    
+
     ctxFib.strokeStyle = 'rgba(200,160,78,0.03)';
     ctxFib.lineWidth = 0.5;
     for (let i = 0; i < 20; i++) {
@@ -1280,18 +1280,18 @@ function draw4DSpiral(time) {
         ctxFib.lineTo(W_fib, y);
         ctxFib.stroke();
     }
-    
+
     const cx = 250;
     const cy = 250;
-    
+
     const timeMod = Math.sin(time * 0.3) * 0.3 + 0.7;
     const timeRot = time * 0.15;
     const timePulse = 0.5 + Math.sin(time * 0.4) * 0.5;
-    
+
     const numPoints = 200;
     const maxR = 180;
     const spiralPoints = [];
-    
+
     for (let i = 0; i < numPoints; i++) {
         const frac = i / numPoints;
         const angle = frac * Math.PI * 6 + timeRot;
@@ -1300,7 +1300,7 @@ function draw4DSpiral(time) {
         const y = cy + r * Math.sin(angle) * 0.6;
         spiralPoints.push({x, y, r, angle, frac});
     }
-    
+
     ctxFib.beginPath();
     for (let i = 0; i < spiralPoints.length; i++) {
         const p = spiralPoints[i];
@@ -1310,23 +1310,23 @@ function draw4DSpiral(time) {
     ctxFib.strokeStyle = `rgba(200,160,78,0.15)`;
     ctxFib.lineWidth = 1.5;
     ctxFib.stroke();
-    
+
     for (let i = 0; i < spiralPoints.length; i++) {
         const p = spiralPoints[i];
         const frac = p.frac;
         const hue = 40 + frac * 30 + time * 20;
         const alpha = 0.2 + 0.8 * (1 - Math.abs(frac - 0.5) * 2);
         const size = 1 + 3 * (1 - Math.abs(frac - 0.5) * 2);
-        
+
         const zOffset = Math.sin(time * 0.5 + frac * 4) * 6;
         const x4d = p.x + zOffset * 0.3;
         const y4d = p.y + zOffset * 0.5;
-        
+
         ctxFib.beginPath();
         ctxFib.arc(x4d, y4d, size, 0, Math.PI * 2);
         ctxFib.fillStyle = `hsla(${hue}, 70%, ${50 + frac * 30}%, ${alpha * 0.8})`;
         ctxFib.fill();
-        
+
         if (i % 3 === 0) {
             ctxFib.shadowColor = `hsla(${hue}, 80%, 60%, 0.2)`;
             ctxFib.shadowBlur = 10;
@@ -1337,18 +1337,18 @@ function draw4DSpiral(time) {
             ctxFib.shadowBlur = 0;
         }
     }
-    
+
     const tetraScale = 60 + 30 * Math.sin(time * 0.2 + 0.5);
     const tetraX = 500;
     const tetraY = 250;
-    
+
     const tetraVerts = [
         {x: 0, y: -tetraScale, z: 0},
         {x: tetraScale * 0.9428, y: tetraScale * 0.3333, z: 0},
         {x: -tetraScale * 0.4714, y: tetraScale * 0.3333, z: tetraScale * 0.8165},
         {x: -tetraScale * 0.4714, y: tetraScale * 0.3333, z: -tetraScale * 0.8165}
     ];
-    
+
     const rotAngle = time * 0.3;
     const projectedVerts = tetraVerts.map(v => {
         let x = v.x;
@@ -1361,14 +1361,14 @@ function draw4DSpiral(time) {
             z: z + tDisplace
         };
     });
-    
+
     const faceIndices = [[0, 1, 2], [0, 2, 3], [0, 3, 1], [1, 3, 2]];
-    
+
     faceIndices.forEach((indices, fi) => {
         const pts = indices.map(i => projectedVerts[i]);
         const alpha = 0.1 + 0.15 * (0.5 + 0.5 * Math.sin(time * 0.7 + fi));
         const hue = 40 + fi * 20 + time * 10;
-        
+
         ctxFib.beginPath();
         ctxFib.moveTo(pts[0].x, pts[0].y);
         ctxFib.lineTo(pts[1].x, pts[1].y);
@@ -1380,7 +1380,7 @@ function draw4DSpiral(time) {
         ctxFib.lineWidth = 0.8;
         ctxFib.stroke();
     });
-    
+
     projectedVerts.forEach((v, i) => {
         const size = 4 + 2 * Math.sin(time * 0.5 + i);
         const hue = 40 + i * 20 + time * 15;
@@ -1392,7 +1392,7 @@ function draw4DSpiral(time) {
         ctxFib.fill();
         ctxFib.shadowBlur = 0;
     });
-    
+
     const spiralEnd = spiralPoints[spiralPoints.length - 1];
     if (spiralEnd) {
         const weaveAngle = time * 0.2;
@@ -1417,23 +1417,23 @@ function draw4DSpiral(time) {
             }
         }
     }
-    
+
     ctxFib.font = '11px Georgia, serif';
     ctxFib.textAlign = 'center';
     ctxFib.fillStyle = 'rgba(200,160,78,0.3)';
     ctxFib.fillText('Ψ(x,y,z,t) = Φ(t) · Tetrahedral Weave', W_fib/2, 40);
-    
+
     ctxFib.font = '9px Courier New, monospace';
     ctxFib.fillStyle = 'rgba(100,200,255,0.2)';
     ctxFib.fillText('4D Coherence: ∂Ψ/∂t + 𝔐·∇·Ψ = ||Ψ||² (Definitional)', W_fib/2, 58);
-    
+
     ctxFib.font = '8px Courier New, monospace';
     ctxFib.textAlign = 'left';
     ctxFib.fillStyle = 'rgba(200,160,78,0.15)';
     ctxFib.fillText(`𝔐 = ${PHI.toFixed(6)}`, 20, 30);
     ctxFib.fillText(`t = ${time.toFixed(3)}`, 20, 44);
     ctxFib.fillText(`4D Weave: ILLUSTRATIVE`, 20, 58);
-    
+
     ctxFib.textAlign = 'right';
     ctxFib.fillStyle = 'rgba(200,160,78,0.1)';
     ctxFib.font = '10px Georgia, serif';
@@ -1442,7 +1442,7 @@ function draw4DSpiral(time) {
     ctxFib.fillStyle = 'rgba(200,160,78,0.08)';
     ctxFib.fillText('Arithmetic identity only', W_fib - 20, 46);
     ctxFib.fillText('Geometry not supplied · Physics open', W_fib - 20, 58);
-    
+
     timeLabel.textContent = `t = ${time.toFixed(3)} · Illustrative 4D Weave`;
 }
 
@@ -1460,10 +1460,10 @@ function masterAnimate() {
     rotX += 0.002;
     rotY += 0.004;
     rotZ += 0.001;
-    
+
     drawPolyhedron(rotX, rotY, rotZ);
     draw4DSpiral(time);
-    
+
     animId = requestAnimationFrame(masterAnimate);
 }
 
